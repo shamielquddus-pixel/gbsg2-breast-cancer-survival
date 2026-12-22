@@ -1,0 +1,687 @@
+STUDYID,USUBJID,TRTP,PARAMCD,PARAM,AVAL,AVALU,CNSR,EVNTDESC
+GBSG2,GBSG2-0001,No hormonal therapy,RFS,Recurrence-free survival (days),1814,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0002,Hormonal therapy,RFS,Recurrence-free survival (days),2018,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0003,Hormonal therapy,RFS,Recurrence-free survival (days),712,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0004,Hormonal therapy,RFS,Recurrence-free survival (days),1807,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0005,No hormonal therapy,RFS,Recurrence-free survival (days),772,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0006,No hormonal therapy,RFS,Recurrence-free survival (days),448,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0007,Hormonal therapy,RFS,Recurrence-free survival (days),2172,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0008,No hormonal therapy,RFS,Recurrence-free survival (days),2161,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0009,No hormonal therapy,RFS,Recurrence-free survival (days),471,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0010,No hormonal therapy,RFS,Recurrence-free survival (days),2014,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0011,Hormonal therapy,RFS,Recurrence-free survival (days),577,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0012,Hormonal therapy,RFS,Recurrence-free survival (days),184,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0013,Hormonal therapy,RFS,Recurrence-free survival (days),1840,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0014,No hormonal therapy,RFS,Recurrence-free survival (days),1842,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0015,Hormonal therapy,RFS,Recurrence-free survival (days),1821,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0016,No hormonal therapy,RFS,Recurrence-free survival (days),1371,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0017,No hormonal therapy,RFS,Recurrence-free survival (days),707,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0018,Hormonal therapy,RFS,Recurrence-free survival (days),1743,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0019,Hormonal therapy,RFS,Recurrence-free survival (days),1781,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0020,No hormonal therapy,RFS,Recurrence-free survival (days),865,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0021,No hormonal therapy,RFS,Recurrence-free survival (days),1684,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0022,No hormonal therapy,RFS,Recurrence-free survival (days),1701,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0023,No hormonal therapy,RFS,Recurrence-free survival (days),1701,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0024,Hormonal therapy,RFS,Recurrence-free survival (days),1693,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0025,No hormonal therapy,RFS,Recurrence-free survival (days),379,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0026,No hormonal therapy,RFS,Recurrence-free survival (days),1105,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0027,Hormonal therapy,RFS,Recurrence-free survival (days),548,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0028,No hormonal therapy,RFS,Recurrence-free survival (days),1296,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0029,Hormonal therapy,RFS,Recurrence-free survival (days),1483,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0030,No hormonal therapy,RFS,Recurrence-free survival (days),1570,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0031,No hormonal therapy,RFS,Recurrence-free survival (days),1469,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0032,No hormonal therapy,RFS,Recurrence-free survival (days),1472,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0033,Hormonal therapy,RFS,Recurrence-free survival (days),1342,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0034,No hormonal therapy,RFS,Recurrence-free survival (days),1349,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0035,No hormonal therapy,RFS,Recurrence-free survival (days),1162,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0036,Hormonal therapy,RFS,Recurrence-free survival (days),1342,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0037,No hormonal therapy,RFS,Recurrence-free survival (days),797,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0038,No hormonal therapy,RFS,Recurrence-free survival (days),1232,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0039,No hormonal therapy,RFS,Recurrence-free survival (days),1230,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0040,No hormonal therapy,RFS,Recurrence-free survival (days),1205,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0041,No hormonal therapy,RFS,Recurrence-free survival (days),1090,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0042,No hormonal therapy,RFS,Recurrence-free survival (days),1095,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0043,No hormonal therapy,RFS,Recurrence-free survival (days),449,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0044,Hormonal therapy,RFS,Recurrence-free survival (days),972,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0045,Hormonal therapy,RFS,Recurrence-free survival (days),825,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0046,No hormonal therapy,RFS,Recurrence-free survival (days),2438,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0047,No hormonal therapy,RFS,Recurrence-free survival (days),2233,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0048,Hormonal therapy,RFS,Recurrence-free survival (days),286,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0049,Hormonal therapy,RFS,Recurrence-free survival (days),1861,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0050,No hormonal therapy,RFS,Recurrence-free survival (days),1080,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0051,Hormonal therapy,RFS,Recurrence-free survival (days),1521,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0052,No hormonal therapy,RFS,Recurrence-free survival (days),1693,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0053,No hormonal therapy,RFS,Recurrence-free survival (days),1528,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0054,Hormonal therapy,RFS,Recurrence-free survival (days),169,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0055,No hormonal therapy,RFS,Recurrence-free survival (days),272,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0056,No hormonal therapy,RFS,Recurrence-free survival (days),731,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0057,Hormonal therapy,RFS,Recurrence-free survival (days),2059,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0058,Hormonal therapy,RFS,Recurrence-free survival (days),1853,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0059,No hormonal therapy,RFS,Recurrence-free survival (days),1854,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0060,Hormonal therapy,RFS,Recurrence-free survival (days),1645,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0061,Hormonal therapy,RFS,Recurrence-free survival (days),544,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0062,No hormonal therapy,RFS,Recurrence-free survival (days),1666,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0063,No hormonal therapy,RFS,Recurrence-free survival (days),353,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0064,No hormonal therapy,RFS,Recurrence-free survival (days),1791,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0065,Hormonal therapy,RFS,Recurrence-free survival (days),1685,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0066,No hormonal therapy,RFS,Recurrence-free survival (days),191,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0067,No hormonal therapy,RFS,Recurrence-free survival (days),370,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0068,No hormonal therapy,RFS,Recurrence-free survival (days),173,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0069,No hormonal therapy,RFS,Recurrence-free survival (days),242,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0070,No hormonal therapy,RFS,Recurrence-free survival (days),420,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0071,No hormonal therapy,RFS,Recurrence-free survival (days),438,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0072,No hormonal therapy,RFS,Recurrence-free survival (days),1624,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0073,Hormonal therapy,RFS,Recurrence-free survival (days),1036,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0074,No hormonal therapy,RFS,Recurrence-free survival (days),359,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0075,No hormonal therapy,RFS,Recurrence-free survival (days),171,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0076,No hormonal therapy,RFS,Recurrence-free survival (days),959,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0077,No hormonal therapy,RFS,Recurrence-free survival (days),1351,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0078,No hormonal therapy,RFS,Recurrence-free survival (days),486,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0079,No hormonal therapy,RFS,Recurrence-free survival (days),525,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0080,No hormonal therapy,RFS,Recurrence-free survival (days),762,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0081,No hormonal therapy,RFS,Recurrence-free survival (days),175,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0082,No hormonal therapy,RFS,Recurrence-free survival (days),1195,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0083,No hormonal therapy,RFS,Recurrence-free survival (days),338,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0084,No hormonal therapy,RFS,Recurrence-free survival (days),1125,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0085,Hormonal therapy,RFS,Recurrence-free survival (days),916,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0086,Hormonal therapy,RFS,Recurrence-free survival (days),972,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0087,No hormonal therapy,RFS,Recurrence-free survival (days),867,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0088,No hormonal therapy,RFS,Recurrence-free survival (days),249,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0089,No hormonal therapy,RFS,Recurrence-free survival (days),281,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0090,No hormonal therapy,RFS,Recurrence-free survival (days),758,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0091,Hormonal therapy,RFS,Recurrence-free survival (days),377,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0092,No hormonal therapy,RFS,Recurrence-free survival (days),1976,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0093,Hormonal therapy,RFS,Recurrence-free survival (days),2539,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0094,No hormonal therapy,RFS,Recurrence-free survival (days),2467,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0095,No hormonal therapy,RFS,Recurrence-free survival (days),876,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0096,No hormonal therapy,RFS,Recurrence-free survival (days),2132,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0097,No hormonal therapy,RFS,Recurrence-free survival (days),426,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0098,No hormonal therapy,RFS,Recurrence-free survival (days),554,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0099,Hormonal therapy,RFS,Recurrence-free survival (days),1246,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0100,No hormonal therapy,RFS,Recurrence-free survival (days),1926,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0101,No hormonal therapy,RFS,Recurrence-free survival (days),1207,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0102,No hormonal therapy,RFS,Recurrence-free survival (days),1852,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0103,No hormonal therapy,RFS,Recurrence-free survival (days),1174,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0104,No hormonal therapy,RFS,Recurrence-free survival (days),1250,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0105,No hormonal therapy,RFS,Recurrence-free survival (days),530,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0106,No hormonal therapy,RFS,Recurrence-free survival (days),1502,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0107,No hormonal therapy,RFS,Recurrence-free survival (days),1364,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0108,No hormonal therapy,RFS,Recurrence-free survival (days),1170,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0109,No hormonal therapy,RFS,Recurrence-free survival (days),1729,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0110,No hormonal therapy,RFS,Recurrence-free survival (days),1642,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0111,No hormonal therapy,RFS,Recurrence-free survival (days),1218,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0112,No hormonal therapy,RFS,Recurrence-free survival (days),1358,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0113,No hormonal therapy,RFS,Recurrence-free survival (days),360,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0114,No hormonal therapy,RFS,Recurrence-free survival (days),550,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0115,Hormonal therapy,RFS,Recurrence-free survival (days),857,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0116,No hormonal therapy,RFS,Recurrence-free survival (days),768,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0117,No hormonal therapy,RFS,Recurrence-free survival (days),858,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0118,Hormonal therapy,RFS,Recurrence-free survival (days),770,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0119,No hormonal therapy,RFS,Recurrence-free survival (days),679,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0120,No hormonal therapy,RFS,Recurrence-free survival (days),1164,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0121,No hormonal therapy,RFS,Recurrence-free survival (days),350,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0122,No hormonal therapy,RFS,Recurrence-free survival (days),578,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0123,No hormonal therapy,RFS,Recurrence-free survival (days),1460,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0124,No hormonal therapy,RFS,Recurrence-free survival (days),1434,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0125,Hormonal therapy,RFS,Recurrence-free survival (days),1763,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0126,No hormonal therapy,RFS,Recurrence-free survival (days),889,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0127,Hormonal therapy,RFS,Recurrence-free survival (days),357,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0128,No hormonal therapy,RFS,Recurrence-free survival (days),547,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0129,Hormonal therapy,RFS,Recurrence-free survival (days),1722,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0130,Hormonal therapy,RFS,Recurrence-free survival (days),2372,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0131,Hormonal therapy,RFS,Recurrence-free survival (days),2030,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0132,No hormonal therapy,RFS,Recurrence-free survival (days),1002,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0133,No hormonal therapy,RFS,Recurrence-free survival (days),1280,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0134,No hormonal therapy,RFS,Recurrence-free survival (days),338,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0135,Hormonal therapy,RFS,Recurrence-free survival (days),533,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0136,Hormonal therapy,RFS,Recurrence-free survival (days),168,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0137,Hormonal therapy,RFS,Recurrence-free survival (days),1169,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0138,No hormonal therapy,RFS,Recurrence-free survival (days),1675,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0139,No hormonal therapy,RFS,Recurrence-free survival (days),1862,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0140,No hormonal therapy,RFS,Recurrence-free survival (days),629,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0141,No hormonal therapy,RFS,Recurrence-free survival (days),1167,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0142,No hormonal therapy,RFS,Recurrence-free survival (days),495,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0143,No hormonal therapy,RFS,Recurrence-free survival (days),967,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0144,Hormonal therapy,RFS,Recurrence-free survival (days),1720,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0145,Hormonal therapy,RFS,Recurrence-free survival (days),598,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0146,Hormonal therapy,RFS,Recurrence-free survival (days),392,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0147,No hormonal therapy,RFS,Recurrence-free survival (days),1502,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0148,Hormonal therapy,RFS,Recurrence-free survival (days),229,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0149,No hormonal therapy,RFS,Recurrence-free survival (days),310,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0150,No hormonal therapy,RFS,Recurrence-free survival (days),1296,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0151,No hormonal therapy,RFS,Recurrence-free survival (days),488,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0152,No hormonal therapy,RFS,Recurrence-free survival (days),942,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0153,Hormonal therapy,RFS,Recurrence-free survival (days),570,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0154,No hormonal therapy,RFS,Recurrence-free survival (days),1177,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0155,Hormonal therapy,RFS,Recurrence-free survival (days),1113,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0156,No hormonal therapy,RFS,Recurrence-free survival (days),288,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0157,Hormonal therapy,RFS,Recurrence-free survival (days),723,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0158,No hormonal therapy,RFS,Recurrence-free survival (days),403,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0159,No hormonal therapy,RFS,Recurrence-free survival (days),1225,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0160,No hormonal therapy,RFS,Recurrence-free survival (days),338,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0161,No hormonal therapy,RFS,Recurrence-free survival (days),1337,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0162,No hormonal therapy,RFS,Recurrence-free survival (days),1420,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0163,No hormonal therapy,RFS,Recurrence-free survival (days),2048,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0164,No hormonal therapy,RFS,Recurrence-free survival (days),600,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0165,No hormonal therapy,RFS,Recurrence-free survival (days),1765,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0166,No hormonal therapy,RFS,Recurrence-free survival (days),491,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0167,No hormonal therapy,RFS,Recurrence-free survival (days),305,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0168,No hormonal therapy,RFS,Recurrence-free survival (days),1582,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0169,No hormonal therapy,RFS,Recurrence-free survival (days),1771,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0170,No hormonal therapy,RFS,Recurrence-free survival (days),960,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0171,No hormonal therapy,RFS,Recurrence-free survival (days),571,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0172,No hormonal therapy,RFS,Recurrence-free survival (days),675,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0173,No hormonal therapy,RFS,Recurrence-free survival (days),285,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0174,No hormonal therapy,RFS,Recurrence-free survival (days),1472,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0175,No hormonal therapy,RFS,Recurrence-free survival (days),1279,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0176,No hormonal therapy,RFS,Recurrence-free survival (days),148,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0177,Hormonal therapy,RFS,Recurrence-free survival (days),1863,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0178,Hormonal therapy,RFS,Recurrence-free survival (days),1933,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0179,No hormonal therapy,RFS,Recurrence-free survival (days),358,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0180,Hormonal therapy,RFS,Recurrence-free survival (days),734,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0181,Hormonal therapy,RFS,Recurrence-free survival (days),2372,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0182,No hormonal therapy,RFS,Recurrence-free survival (days),2563,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0183,Hormonal therapy,RFS,Recurrence-free survival (days),2372,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0184,Hormonal therapy,RFS,Recurrence-free survival (days),1989,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0185,Hormonal therapy,RFS,Recurrence-free survival (days),2015,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0186,Hormonal therapy,RFS,Recurrence-free survival (days),1956,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0187,No hormonal therapy,RFS,Recurrence-free survival (days),945,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0188,Hormonal therapy,RFS,Recurrence-free survival (days),2153,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0189,No hormonal therapy,RFS,Recurrence-free survival (days),838,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0190,No hormonal therapy,RFS,Recurrence-free survival (days),113,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0191,Hormonal therapy,RFS,Recurrence-free survival (days),1833,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0192,No hormonal therapy,RFS,Recurrence-free survival (days),1722,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0193,No hormonal therapy,RFS,Recurrence-free survival (days),241,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0194,Hormonal therapy,RFS,Recurrence-free survival (days),1352,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0195,No hormonal therapy,RFS,Recurrence-free survival (days),1702,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0196,Hormonal therapy,RFS,Recurrence-free survival (days),1222,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0197,No hormonal therapy,RFS,Recurrence-free survival (days),1089,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0198,No hormonal therapy,RFS,Recurrence-free survival (days),1243,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0199,No hormonal therapy,RFS,Recurrence-free survival (days),579,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0200,Hormonal therapy,RFS,Recurrence-free survival (days),1043,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0201,No hormonal therapy,RFS,Recurrence-free survival (days),2234,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0202,No hormonal therapy,RFS,Recurrence-free survival (days),2297,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0203,Hormonal therapy,RFS,Recurrence-free survival (days),2014,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0204,No hormonal therapy,RFS,Recurrence-free survival (days),518,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0205,No hormonal therapy,RFS,Recurrence-free survival (days),940,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0206,No hormonal therapy,RFS,Recurrence-free survival (days),766,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0207,No hormonal therapy,RFS,Recurrence-free survival (days),251,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0208,No hormonal therapy,RFS,Recurrence-free survival (days),1959,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0209,No hormonal therapy,RFS,Recurrence-free survival (days),1897,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0210,No hormonal therapy,RFS,Recurrence-free survival (days),160,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0211,No hormonal therapy,RFS,Recurrence-free survival (days),970,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0212,No hormonal therapy,RFS,Recurrence-free survival (days),892,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0213,Hormonal therapy,RFS,Recurrence-free survival (days),753,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0214,No hormonal therapy,RFS,Recurrence-free survival (days),348,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0215,Hormonal therapy,RFS,Recurrence-free survival (days),275,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0216,No hormonal therapy,RFS,Recurrence-free survival (days),1329,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0217,No hormonal therapy,RFS,Recurrence-free survival (days),1193,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0218,Hormonal therapy,RFS,Recurrence-free survival (days),698,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0219,No hormonal therapy,RFS,Recurrence-free survival (days),436,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0220,Hormonal therapy,RFS,Recurrence-free survival (days),552,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0221,Hormonal therapy,RFS,Recurrence-free survival (days),564,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0222,No hormonal therapy,RFS,Recurrence-free survival (days),2239,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0223,Hormonal therapy,RFS,Recurrence-free survival (days),2237,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0224,No hormonal therapy,RFS,Recurrence-free survival (days),529,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0225,No hormonal therapy,RFS,Recurrence-free survival (days),1820,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0226,Hormonal therapy,RFS,Recurrence-free survival (days),1756,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0227,Hormonal therapy,RFS,Recurrence-free survival (days),515,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0228,Hormonal therapy,RFS,Recurrence-free survival (days),272,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0229,No hormonal therapy,RFS,Recurrence-free survival (days),891,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0230,No hormonal therapy,RFS,Recurrence-free survival (days),1356,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0231,No hormonal therapy,RFS,Recurrence-free survival (days),1352,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0232,No hormonal therapy,RFS,Recurrence-free survival (days),1077,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0233,Hormonal therapy,RFS,Recurrence-free survival (days),675,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0234,Hormonal therapy,RFS,Recurrence-free survival (days),855,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0235,No hormonal therapy,RFS,Recurrence-free survival (days),740,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0236,Hormonal therapy,RFS,Recurrence-free survival (days),2551,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0237,No hormonal therapy,RFS,Recurrence-free survival (days),754,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0238,No hormonal therapy,RFS,Recurrence-free survival (days),819,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0239,Hormonal therapy,RFS,Recurrence-free survival (days),1280,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0240,No hormonal therapy,RFS,Recurrence-free survival (days),2388,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0241,Hormonal therapy,RFS,Recurrence-free survival (days),2296,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0242,Hormonal therapy,RFS,Recurrence-free survival (days),1884,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0243,Hormonal therapy,RFS,Recurrence-free survival (days),1059,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0244,No hormonal therapy,RFS,Recurrence-free survival (days),859,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0245,Hormonal therapy,RFS,Recurrence-free survival (days),1109,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0246,No hormonal therapy,RFS,Recurrence-free survival (days),1192,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0247,No hormonal therapy,RFS,Recurrence-free survival (days),1806,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0248,Hormonal therapy,RFS,Recurrence-free survival (days),500,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0249,No hormonal therapy,RFS,Recurrence-free survival (days),1589,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0250,Hormonal therapy,RFS,Recurrence-free survival (days),1463,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0251,Hormonal therapy,RFS,Recurrence-free survival (days),1826,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0252,No hormonal therapy,RFS,Recurrence-free survival (days),1231,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0253,No hormonal therapy,RFS,Recurrence-free survival (days),1117,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0254,Hormonal therapy,RFS,Recurrence-free survival (days),836,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0255,No hormonal therapy,RFS,Recurrence-free survival (days),1222,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0256,No hormonal therapy,RFS,Recurrence-free survival (days),663,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0257,Hormonal therapy,RFS,Recurrence-free survival (days),722,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0258,Hormonal therapy,RFS,Recurrence-free survival (days),322,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0259,Hormonal therapy,RFS,Recurrence-free survival (days),1150,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0260,No hormonal therapy,RFS,Recurrence-free survival (days),446,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0261,Hormonal therapy,RFS,Recurrence-free survival (days),1855,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0262,Hormonal therapy,RFS,Recurrence-free survival (days),238,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0263,No hormonal therapy,RFS,Recurrence-free survival (days),1838,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0264,Hormonal therapy,RFS,Recurrence-free survival (days),1826,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0265,No hormonal therapy,RFS,Recurrence-free survival (days),1093,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0266,No hormonal therapy,RFS,Recurrence-free survival (days),2051,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0267,No hormonal therapy,RFS,Recurrence-free survival (days),370,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0268,No hormonal therapy,RFS,Recurrence-free survival (days),861,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0269,No hormonal therapy,RFS,Recurrence-free survival (days),1587,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0270,No hormonal therapy,RFS,Recurrence-free survival (days),552,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0271,No hormonal therapy,RFS,Recurrence-free survival (days),2353,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0272,Hormonal therapy,RFS,Recurrence-free survival (days),2471,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0273,Hormonal therapy,RFS,Recurrence-free survival (days),893,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0274,No hormonal therapy,RFS,Recurrence-free survival (days),2093,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0275,Hormonal therapy,RFS,Recurrence-free survival (days),2612,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0276,Hormonal therapy,RFS,Recurrence-free survival (days),956,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0277,Hormonal therapy,RFS,Recurrence-free survival (days),1637,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0278,Hormonal therapy,RFS,Recurrence-free survival (days),2456,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0279,No hormonal therapy,RFS,Recurrence-free survival (days),2227,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0280,No hormonal therapy,RFS,Recurrence-free survival (days),1601,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0281,Hormonal therapy,RFS,Recurrence-free survival (days),1841,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0282,Hormonal therapy,RFS,Recurrence-free survival (days),2177,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0283,No hormonal therapy,RFS,Recurrence-free survival (days),2052,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0284,Hormonal therapy,RFS,Recurrence-free survival (days),973,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0285,No hormonal therapy,RFS,Recurrence-free survival (days),2156,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0286,Hormonal therapy,RFS,Recurrence-free survival (days),1499,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0287,Hormonal therapy,RFS,Recurrence-free survival (days),2030,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0288,Hormonal therapy,RFS,Recurrence-free survival (days),573,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0289,No hormonal therapy,RFS,Recurrence-free survival (days),1666,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0290,No hormonal therapy,RFS,Recurrence-free survival (days),1979,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0291,Hormonal therapy,RFS,Recurrence-free survival (days),1786,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0292,No hormonal therapy,RFS,Recurrence-free survival (days),1847,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0293,Hormonal therapy,RFS,Recurrence-free survival (days),2009,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0294,No hormonal therapy,RFS,Recurrence-free survival (days),1926,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0295,Hormonal therapy,RFS,Recurrence-free survival (days),1490,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0296,No hormonal therapy,RFS,Recurrence-free survival (days),233,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0297,No hormonal therapy,RFS,Recurrence-free survival (days),1240,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0298,No hormonal therapy,RFS,Recurrence-free survival (days),1751,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0299,No hormonal therapy,RFS,Recurrence-free survival (days),1878,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0300,No hormonal therapy,RFS,Recurrence-free survival (days),1171,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0301,No hormonal therapy,RFS,Recurrence-free survival (days),1751,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0302,Hormonal therapy,RFS,Recurrence-free survival (days),1756,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0303,No hormonal therapy,RFS,Recurrence-free survival (days),714,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0304,Hormonal therapy,RFS,Recurrence-free survival (days),1505,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0305,No hormonal therapy,RFS,Recurrence-free survival (days),776,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0306,No hormonal therapy,RFS,Recurrence-free survival (days),1443,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0307,No hormonal therapy,RFS,Recurrence-free survival (days),1317,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0308,Hormonal therapy,RFS,Recurrence-free survival (days),870,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0309,No hormonal therapy,RFS,Recurrence-free survival (days),859,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0310,No hormonal therapy,RFS,Recurrence-free survival (days),223,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0311,No hormonal therapy,RFS,Recurrence-free survival (days),1212,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0312,No hormonal therapy,RFS,Recurrence-free survival (days),1119,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0313,No hormonal therapy,RFS,Recurrence-free survival (days),740,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0314,Hormonal therapy,RFS,Recurrence-free survival (days),1062,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0315,No hormonal therapy,RFS,Recurrence-free survival (days),8,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0316,Hormonal therapy,RFS,Recurrence-free survival (days),936,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0317,No hormonal therapy,RFS,Recurrence-free survival (days),740,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0318,Hormonal therapy,RFS,Recurrence-free survival (days),632,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0319,Hormonal therapy,RFS,Recurrence-free survival (days),1760,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0320,No hormonal therapy,RFS,Recurrence-free survival (days),1013,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0321,No hormonal therapy,RFS,Recurrence-free survival (days),779,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0322,No hormonal therapy,RFS,Recurrence-free survival (days),375,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0323,Hormonal therapy,RFS,Recurrence-free survival (days),1323,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0324,No hormonal therapy,RFS,Recurrence-free survival (days),1233,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0325,No hormonal therapy,RFS,Recurrence-free survival (days),986,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0326,No hormonal therapy,RFS,Recurrence-free survival (days),650,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0327,No hormonal therapy,RFS,Recurrence-free survival (days),628,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0328,No hormonal therapy,RFS,Recurrence-free survival (days),1866,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0329,Hormonal therapy,RFS,Recurrence-free survival (days),491,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0330,Hormonal therapy,RFS,Recurrence-free survival (days),1918,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0331,No hormonal therapy,RFS,Recurrence-free survival (days),72,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0332,Hormonal therapy,RFS,Recurrence-free survival (days),1140,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0333,Hormonal therapy,RFS,Recurrence-free survival (days),799,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0334,No hormonal therapy,RFS,Recurrence-free survival (days),1105,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0335,No hormonal therapy,RFS,Recurrence-free survival (days),548,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0336,Hormonal therapy,RFS,Recurrence-free survival (days),227,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0337,No hormonal therapy,RFS,Recurrence-free survival (days),1838,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0338,Hormonal therapy,RFS,Recurrence-free survival (days),1833,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0339,No hormonal therapy,RFS,Recurrence-free survival (days),550,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0340,Hormonal therapy,RFS,Recurrence-free survival (days),426,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0341,No hormonal therapy,RFS,Recurrence-free survival (days),1834,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0342,No hormonal therapy,RFS,Recurrence-free survival (days),1604,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0343,No hormonal therapy,RFS,Recurrence-free survival (days),772,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0344,Hormonal therapy,RFS,Recurrence-free survival (days),1146,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0345,No hormonal therapy,RFS,Recurrence-free survival (days),371,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0346,No hormonal therapy,RFS,Recurrence-free survival (days),883,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0347,No hormonal therapy,RFS,Recurrence-free survival (days),1735,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0348,Hormonal therapy,RFS,Recurrence-free survival (days),554,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0349,No hormonal therapy,RFS,Recurrence-free survival (days),790,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0350,No hormonal therapy,RFS,Recurrence-free survival (days),1340,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0351,No hormonal therapy,RFS,Recurrence-free survival (days),490,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0352,No hormonal therapy,RFS,Recurrence-free survival (days),1557,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0353,No hormonal therapy,RFS,Recurrence-free survival (days),594,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0354,Hormonal therapy,RFS,Recurrence-free survival (days),828,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0355,No hormonal therapy,RFS,Recurrence-free survival (days),594,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0356,No hormonal therapy,RFS,Recurrence-free survival (days),841,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0357,Hormonal therapy,RFS,Recurrence-free survival (days),695,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0358,Hormonal therapy,RFS,Recurrence-free survival (days),2556,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0359,No hormonal therapy,RFS,Recurrence-free survival (days),1753,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0360,No hormonal therapy,RFS,Recurrence-free survival (days),417,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0361,No hormonal therapy,RFS,Recurrence-free survival (days),956,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0362,Hormonal therapy,RFS,Recurrence-free survival (days),1846,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0363,No hormonal therapy,RFS,Recurrence-free survival (days),1703,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0364,No hormonal therapy,RFS,Recurrence-free survival (days),1720,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0365,Hormonal therapy,RFS,Recurrence-free survival (days),1355,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0366,No hormonal therapy,RFS,Recurrence-free survival (days),1603,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0367,No hormonal therapy,RFS,Recurrence-free survival (days),476,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0368,Hormonal therapy,RFS,Recurrence-free survival (days),1350,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0369,Hormonal therapy,RFS,Recurrence-free survival (days),1341,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0370,Hormonal therapy,RFS,Recurrence-free survival (days),2449,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0371,No hormonal therapy,RFS,Recurrence-free survival (days),2286,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0372,No hormonal therapy,RFS,Recurrence-free survival (days),456,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0373,No hormonal therapy,RFS,Recurrence-free survival (days),536,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0374,No hormonal therapy,RFS,Recurrence-free survival (days),612,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0375,No hormonal therapy,RFS,Recurrence-free survival (days),2034,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0376,No hormonal therapy,RFS,Recurrence-free survival (days),1990,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0377,No hormonal therapy,RFS,Recurrence-free survival (days),2456,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0378,No hormonal therapy,RFS,Recurrence-free survival (days),2205,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0379,No hormonal therapy,RFS,Recurrence-free survival (days),544,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0380,No hormonal therapy,RFS,Recurrence-free survival (days),336,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0381,No hormonal therapy,RFS,Recurrence-free survival (days),2057,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0382,No hormonal therapy,RFS,Recurrence-free survival (days),575,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0383,No hormonal therapy,RFS,Recurrence-free survival (days),2011,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0384,No hormonal therapy,RFS,Recurrence-free survival (days),537,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0385,Hormonal therapy,RFS,Recurrence-free survival (days),2217,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0386,No hormonal therapy,RFS,Recurrence-free survival (days),1814,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0387,Hormonal therapy,RFS,Recurrence-free survival (days),890,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0388,Hormonal therapy,RFS,Recurrence-free survival (days),1114,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0389,No hormonal therapy,RFS,Recurrence-free survival (days),974,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0390,Hormonal therapy,RFS,Recurrence-free survival (days),296,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0391,Hormonal therapy,RFS,Recurrence-free survival (days),2320,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0392,No hormonal therapy,RFS,Recurrence-free survival (days),795,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0393,No hormonal therapy,RFS,Recurrence-free survival (days),867,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0394,No hormonal therapy,RFS,Recurrence-free survival (days),1703,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0395,No hormonal therapy,RFS,Recurrence-free survival (days),670,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0396,No hormonal therapy,RFS,Recurrence-free survival (days),981,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0397,No hormonal therapy,RFS,Recurrence-free survival (days),1094,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0398,Hormonal therapy,RFS,Recurrence-free survival (days),755,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0399,No hormonal therapy,RFS,Recurrence-free survival (days),1388,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0400,No hormonal therapy,RFS,Recurrence-free survival (days),1387,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0401,No hormonal therapy,RFS,Recurrence-free survival (days),535,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0402,No hormonal therapy,RFS,Recurrence-free survival (days),1653,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0403,No hormonal therapy,RFS,Recurrence-free survival (days),1904,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0404,Hormonal therapy,RFS,Recurrence-free survival (days),1868,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0405,Hormonal therapy,RFS,Recurrence-free survival (days),1767,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0406,No hormonal therapy,RFS,Recurrence-free survival (days),855,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0407,No hormonal therapy,RFS,Recurrence-free survival (days),1157,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0408,Hormonal therapy,RFS,Recurrence-free survival (days),1869,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0409,No hormonal therapy,RFS,Recurrence-free survival (days),1152,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0410,No hormonal therapy,RFS,Recurrence-free survival (days),1401,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0411,No hormonal therapy,RFS,Recurrence-free survival (days),918,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0412,No hormonal therapy,RFS,Recurrence-free survival (days),745,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0413,Hormonal therapy,RFS,Recurrence-free survival (days),1283,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0414,Hormonal therapy,RFS,Recurrence-free survival (days),1481,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0415,Hormonal therapy,RFS,Recurrence-free survival (days),1807,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0416,Hormonal therapy,RFS,Recurrence-free survival (days),542,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0417,No hormonal therapy,RFS,Recurrence-free survival (days),1441,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0418,Hormonal therapy,RFS,Recurrence-free survival (days),1277,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0419,Hormonal therapy,RFS,Recurrence-free survival (days),1486,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0420,No hormonal therapy,RFS,Recurrence-free survival (days),273,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0421,Hormonal therapy,RFS,Recurrence-free survival (days),177,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0422,No hormonal therapy,RFS,Recurrence-free survival (days),545,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0423,No hormonal therapy,RFS,Recurrence-free survival (days),1185,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0424,No hormonal therapy,RFS,Recurrence-free survival (days),631,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0425,No hormonal therapy,RFS,Recurrence-free survival (days),995,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0426,No hormonal therapy,RFS,Recurrence-free survival (days),1088,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0427,No hormonal therapy,RFS,Recurrence-free survival (days),877,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0428,No hormonal therapy,RFS,Recurrence-free survival (days),798,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0429,Hormonal therapy,RFS,Recurrence-free survival (days),2380,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0430,Hormonal therapy,RFS,Recurrence-free survival (days),1679,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0431,Hormonal therapy,RFS,Recurrence-free survival (days),498,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0432,No hormonal therapy,RFS,Recurrence-free survival (days),2138,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0433,No hormonal therapy,RFS,Recurrence-free survival (days),2175,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0434,No hormonal therapy,RFS,Recurrence-free survival (days),2271,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0435,No hormonal therapy,RFS,Recurrence-free survival (days),17,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0436,Hormonal therapy,RFS,Recurrence-free survival (days),964,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0437,Hormonal therapy,RFS,Recurrence-free survival (days),540,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0438,No hormonal therapy,RFS,Recurrence-free survival (days),747,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0439,No hormonal therapy,RFS,Recurrence-free survival (days),650,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0440,Hormonal therapy,RFS,Recurrence-free survival (days),410,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0441,No hormonal therapy,RFS,Recurrence-free survival (days),624,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0442,No hormonal therapy,RFS,Recurrence-free survival (days),1560,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0443,No hormonal therapy,RFS,Recurrence-free survival (days),455,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0444,No hormonal therapy,RFS,Recurrence-free survival (days),1629,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0445,No hormonal therapy,RFS,Recurrence-free survival (days),1730,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0446,Hormonal therapy,RFS,Recurrence-free survival (days),1483,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0447,No hormonal therapy,RFS,Recurrence-free survival (days),687,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0448,No hormonal therapy,RFS,Recurrence-free survival (days),308,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0449,No hormonal therapy,RFS,Recurrence-free survival (days),563,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0450,Hormonal therapy,RFS,Recurrence-free survival (days),46,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0451,No hormonal therapy,RFS,Recurrence-free survival (days),2144,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0452,No hormonal therapy,RFS,Recurrence-free survival (days),344,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0453,Hormonal therapy,RFS,Recurrence-free survival (days),945,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0454,Hormonal therapy,RFS,Recurrence-free survival (days),1905,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0455,Hormonal therapy,RFS,Recurrence-free survival (days),855,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0456,No hormonal therapy,RFS,Recurrence-free survival (days),2370,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0457,No hormonal therapy,RFS,Recurrence-free survival (days),853,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0458,No hormonal therapy,RFS,Recurrence-free survival (days),692,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0459,Hormonal therapy,RFS,Recurrence-free survival (days),475,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0460,Hormonal therapy,RFS,Recurrence-free survival (days),2195,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0461,Hormonal therapy,RFS,Recurrence-free survival (days),758,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0462,Hormonal therapy,RFS,Recurrence-free survival (days),648,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0463,No hormonal therapy,RFS,Recurrence-free survival (days),761,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0464,No hormonal therapy,RFS,Recurrence-free survival (days),596,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0465,No hormonal therapy,RFS,Recurrence-free survival (days),195,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0466,Hormonal therapy,RFS,Recurrence-free survival (days),473,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0467,Hormonal therapy,RFS,Recurrence-free survival (days),747,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0468,Hormonal therapy,RFS,Recurrence-free survival (days),2659,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0469,Hormonal therapy,RFS,Recurrence-free survival (days),1977,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0470,Hormonal therapy,RFS,Recurrence-free survival (days),2401,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0471,No hormonal therapy,RFS,Recurrence-free survival (days),1499,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0472,No hormonal therapy,RFS,Recurrence-free survival (days),1856,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0473,No hormonal therapy,RFS,Recurrence-free survival (days),595,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0474,No hormonal therapy,RFS,Recurrence-free survival (days),2148,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0475,Hormonal therapy,RFS,Recurrence-free survival (days),2126,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0476,Hormonal therapy,RFS,Recurrence-free survival (days),1975,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0477,Hormonal therapy,RFS,Recurrence-free survival (days),1641,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0478,Hormonal therapy,RFS,Recurrence-free survival (days),1717,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0479,Hormonal therapy,RFS,Recurrence-free survival (days),1858,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0480,No hormonal therapy,RFS,Recurrence-free survival (days),2049,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0481,Hormonal therapy,RFS,Recurrence-free survival (days),1502,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0482,No hormonal therapy,RFS,Recurrence-free survival (days),1922,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0483,Hormonal therapy,RFS,Recurrence-free survival (days),1818,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0484,Hormonal therapy,RFS,Recurrence-free survival (days),1100,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0485,No hormonal therapy,RFS,Recurrence-free survival (days),1499,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0486,No hormonal therapy,RFS,Recurrence-free survival (days),359,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0487,Hormonal therapy,RFS,Recurrence-free survival (days),1645,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0488,No hormonal therapy,RFS,Recurrence-free survival (days),1356,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0489,Hormonal therapy,RFS,Recurrence-free survival (days),1632,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0490,No hormonal therapy,RFS,Recurrence-free survival (days),967,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0491,Hormonal therapy,RFS,Recurrence-free survival (days),1091,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0492,Hormonal therapy,RFS,Recurrence-free survival (days),918,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0493,Hormonal therapy,RFS,Recurrence-free survival (days),557,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0494,No hormonal therapy,RFS,Recurrence-free survival (days),1219,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0495,Hormonal therapy,RFS,Recurrence-free survival (days),2170,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0496,Hormonal therapy,RFS,Recurrence-free survival (days),729,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0497,No hormonal therapy,RFS,Recurrence-free survival (days),1449,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0498,No hormonal therapy,RFS,Recurrence-free survival (days),991,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0499,No hormonal therapy,RFS,Recurrence-free survival (days),481,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0500,Hormonal therapy,RFS,Recurrence-free survival (days),1655,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0501,No hormonal therapy,RFS,Recurrence-free survival (days),857,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0502,Hormonal therapy,RFS,Recurrence-free survival (days),369,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0503,Hormonal therapy,RFS,Recurrence-free survival (days),1627,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0504,Hormonal therapy,RFS,Recurrence-free survival (days),1578,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0505,No hormonal therapy,RFS,Recurrence-free survival (days),732,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0506,No hormonal therapy,RFS,Recurrence-free survival (days),460,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0507,No hormonal therapy,RFS,Recurrence-free survival (days),1208,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0508,Hormonal therapy,RFS,Recurrence-free survival (days),730,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0509,No hormonal therapy,RFS,Recurrence-free survival (days),722,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0510,Hormonal therapy,RFS,Recurrence-free survival (days),717,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0511,No hormonal therapy,RFS,Recurrence-free survival (days),651,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0512,No hormonal therapy,RFS,Recurrence-free survival (days),637,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0513,No hormonal therapy,RFS,Recurrence-free survival (days),615,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0514,Hormonal therapy,RFS,Recurrence-free survival (days),42,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0515,No hormonal therapy,RFS,Recurrence-free survival (days),307,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0516,No hormonal therapy,RFS,Recurrence-free survival (days),983,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0517,No hormonal therapy,RFS,Recurrence-free survival (days),120,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0518,No hormonal therapy,RFS,Recurrence-free survival (days),1525,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0519,No hormonal therapy,RFS,Recurrence-free survival (days),1680,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0520,No hormonal therapy,RFS,Recurrence-free survival (days),1730,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0521,No hormonal therapy,RFS,Recurrence-free survival (days),805,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0522,No hormonal therapy,RFS,Recurrence-free survival (days),2388,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0523,Hormonal therapy,RFS,Recurrence-free survival (days),559,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0524,Hormonal therapy,RFS,Recurrence-free survival (days),1977,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0525,No hormonal therapy,RFS,Recurrence-free survival (days),476,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0526,Hormonal therapy,RFS,Recurrence-free survival (days),1514,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0527,No hormonal therapy,RFS,Recurrence-free survival (days),1617,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0528,No hormonal therapy,RFS,Recurrence-free survival (days),1094,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0529,Hormonal therapy,RFS,Recurrence-free survival (days),784,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0530,No hormonal therapy,RFS,Recurrence-free survival (days),181,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0531,No hormonal therapy,RFS,Recurrence-free survival (days),415,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0532,Hormonal therapy,RFS,Recurrence-free survival (days),1120,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0533,No hormonal therapy,RFS,Recurrence-free survival (days),316,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0534,No hormonal therapy,RFS,Recurrence-free survival (days),637,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0535,No hormonal therapy,RFS,Recurrence-free survival (days),247,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0536,Hormonal therapy,RFS,Recurrence-free survival (days),888,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0537,No hormonal therapy,RFS,Recurrence-free survival (days),622,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0538,Hormonal therapy,RFS,Recurrence-free survival (days),806,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0539,Hormonal therapy,RFS,Recurrence-free survival (days),1163,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0540,No hormonal therapy,RFS,Recurrence-free survival (days),1721,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0541,No hormonal therapy,RFS,Recurrence-free survival (days),741,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0542,No hormonal therapy,RFS,Recurrence-free survival (days),372,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0543,No hormonal therapy,RFS,Recurrence-free survival (days),1331,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0544,Hormonal therapy,RFS,Recurrence-free survival (days),394,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0545,No hormonal therapy,RFS,Recurrence-free survival (days),652,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0546,No hormonal therapy,RFS,Recurrence-free survival (days),657,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0547,No hormonal therapy,RFS,Recurrence-free survival (days),567,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0548,Hormonal therapy,RFS,Recurrence-free survival (days),429,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0549,No hormonal therapy,RFS,Recurrence-free survival (days),566,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0550,Hormonal therapy,RFS,Recurrence-free survival (days),15,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0551,No hormonal therapy,RFS,Recurrence-free survival (days),98,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0552,Hormonal therapy,RFS,Recurrence-free survival (days),368,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0553,Hormonal therapy,RFS,Recurrence-free survival (days),432,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0554,No hormonal therapy,RFS,Recurrence-free survival (days),319,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0555,No hormonal therapy,RFS,Recurrence-free survival (days),65,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0556,No hormonal therapy,RFS,Recurrence-free survival (days),16,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0557,No hormonal therapy,RFS,Recurrence-free survival (days),29,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0558,No hormonal therapy,RFS,Recurrence-free survival (days),18,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0559,No hormonal therapy,RFS,Recurrence-free survival (days),17,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0560,Hormonal therapy,RFS,Recurrence-free survival (days),308,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0561,No hormonal therapy,RFS,Recurrence-free survival (days),1965,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0562,Hormonal therapy,RFS,Recurrence-free survival (days),548,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0563,No hormonal therapy,RFS,Recurrence-free survival (days),293,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0564,Hormonal therapy,RFS,Recurrence-free survival (days),2017,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0565,No hormonal therapy,RFS,Recurrence-free survival (days),1093,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0566,No hormonal therapy,RFS,Recurrence-free survival (days),792,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0567,No hormonal therapy,RFS,Recurrence-free survival (days),586,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0568,Hormonal therapy,RFS,Recurrence-free survival (days),1434,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0569,No hormonal therapy,RFS,Recurrence-free survival (days),67,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0570,No hormonal therapy,RFS,Recurrence-free survival (days),623,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0571,Hormonal therapy,RFS,Recurrence-free survival (days),2128,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0572,No hormonal therapy,RFS,Recurrence-free survival (days),1965,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0573,No hormonal therapy,RFS,Recurrence-free survival (days),2161,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0574,Hormonal therapy,RFS,Recurrence-free survival (days),1183,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0575,No hormonal therapy,RFS,Recurrence-free survival (days),1108,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0576,No hormonal therapy,RFS,Recurrence-free survival (days),2065,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0577,No hormonal therapy,RFS,Recurrence-free survival (days),1598,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0578,No hormonal therapy,RFS,Recurrence-free survival (days),491,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0579,No hormonal therapy,RFS,Recurrence-free survival (days),1366,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0580,No hormonal therapy,RFS,Recurrence-free survival (days),424,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0581,Hormonal therapy,RFS,Recurrence-free survival (days),859,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0582,Hormonal therapy,RFS,Recurrence-free survival (days),180,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0583,No hormonal therapy,RFS,Recurrence-free survival (days),1625,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0584,No hormonal therapy,RFS,Recurrence-free survival (days),1938,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0585,Hormonal therapy,RFS,Recurrence-free survival (days),1343,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0586,No hormonal therapy,RFS,Recurrence-free survival (days),646,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0587,No hormonal therapy,RFS,Recurrence-free survival (days),2192,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0588,Hormonal therapy,RFS,Recurrence-free survival (days),502,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0589,No hormonal therapy,RFS,Recurrence-free survival (days),1675,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0590,Hormonal therapy,RFS,Recurrence-free survival (days),1363,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0591,No hormonal therapy,RFS,Recurrence-free survival (days),420,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0592,No hormonal therapy,RFS,Recurrence-free survival (days),982,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0593,No hormonal therapy,RFS,Recurrence-free survival (days),1459,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0594,No hormonal therapy,RFS,Recurrence-free survival (days),1192,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0595,No hormonal therapy,RFS,Recurrence-free survival (days),1264,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0596,No hormonal therapy,RFS,Recurrence-free survival (days),1095,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0597,Hormonal therapy,RFS,Recurrence-free survival (days),1078,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0598,Hormonal therapy,RFS,Recurrence-free survival (days),737,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0599,Hormonal therapy,RFS,Recurrence-free survival (days),461,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0600,No hormonal therapy,RFS,Recurrence-free survival (days),465,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0601,No hormonal therapy,RFS,Recurrence-free survival (days),842,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0602,No hormonal therapy,RFS,Recurrence-free survival (days),918,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0603,Hormonal therapy,RFS,Recurrence-free survival (days),374,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0604,No hormonal therapy,RFS,Recurrence-free survival (days),1089,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0605,No hormonal therapy,RFS,Recurrence-free survival (days),1527,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0606,No hormonal therapy,RFS,Recurrence-free survival (days),285,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0607,No hormonal therapy,RFS,Recurrence-free survival (days),1306,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0608,Hormonal therapy,RFS,Recurrence-free survival (days),797,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0609,No hormonal therapy,RFS,Recurrence-free survival (days),1441,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0610,No hormonal therapy,RFS,Recurrence-free survival (days),343,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0611,Hormonal therapy,RFS,Recurrence-free survival (days),936,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0612,No hormonal therapy,RFS,Recurrence-free survival (days),195,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0613,No hormonal therapy,RFS,Recurrence-free survival (days),503,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0614,Hormonal therapy,RFS,Recurrence-free survival (days),827,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0615,Hormonal therapy,RFS,Recurrence-free survival (days),1427,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0616,No hormonal therapy,RFS,Recurrence-free survival (days),854,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0617,Hormonal therapy,RFS,Recurrence-free survival (days),177,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0618,No hormonal therapy,RFS,Recurrence-free survival (days),281,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0619,No hormonal therapy,RFS,Recurrence-free survival (days),205,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0620,Hormonal therapy,RFS,Recurrence-free survival (days),751,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0621,No hormonal therapy,RFS,Recurrence-free survival (days),629,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0622,No hormonal therapy,RFS,Recurrence-free survival (days),526,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0623,No hormonal therapy,RFS,Recurrence-free survival (days),463,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0624,No hormonal therapy,RFS,Recurrence-free survival (days),529,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0625,No hormonal therapy,RFS,Recurrence-free survival (days),623,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0626,No hormonal therapy,RFS,Recurrence-free survival (days),546,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0627,Hormonal therapy,RFS,Recurrence-free survival (days),213,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0628,No hormonal therapy,RFS,Recurrence-free survival (days),276,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0629,Hormonal therapy,RFS,Recurrence-free survival (days),2010,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0630,Hormonal therapy,RFS,Recurrence-free survival (days),2009,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0631,No hormonal therapy,RFS,Recurrence-free survival (days),1984,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0632,No hormonal therapy,RFS,Recurrence-free survival (days),1981,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0633,No hormonal therapy,RFS,Recurrence-free survival (days),624,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0634,No hormonal therapy,RFS,Recurrence-free survival (days),742,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0635,Hormonal therapy,RFS,Recurrence-free survival (days),1818,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0636,Hormonal therapy,RFS,Recurrence-free survival (days),1493,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0637,No hormonal therapy,RFS,Recurrence-free survival (days),1432,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0638,No hormonal therapy,RFS,Recurrence-free survival (days),801,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0639,No hormonal therapy,RFS,Recurrence-free survival (days),1182,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0640,No hormonal therapy,RFS,Recurrence-free survival (days),71,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0641,Hormonal therapy,RFS,Recurrence-free survival (days),114,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0642,Hormonal therapy,RFS,Recurrence-free survival (days),63,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0643,Hormonal therapy,RFS,Recurrence-free survival (days),1722,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0644,Hormonal therapy,RFS,Recurrence-free survival (days),1692,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0645,No hormonal therapy,RFS,Recurrence-free survival (days),177,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0646,No hormonal therapy,RFS,Recurrence-free survival (days),57,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0647,Hormonal therapy,RFS,Recurrence-free survival (days),1152,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0648,No hormonal therapy,RFS,Recurrence-free survival (days),733,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0649,Hormonal therapy,RFS,Recurrence-free survival (days),1459,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0650,No hormonal therapy,RFS,Recurrence-free survival (days),2237,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0651,No hormonal therapy,RFS,Recurrence-free survival (days),933,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0652,No hormonal therapy,RFS,Recurrence-free survival (days),2056,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0653,Hormonal therapy,RFS,Recurrence-free survival (days),1729,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0654,Hormonal therapy,RFS,Recurrence-free survival (days),2024,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0655,No hormonal therapy,RFS,Recurrence-free survival (days),2039,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0656,Hormonal therapy,RFS,Recurrence-free survival (days),2027,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0657,Hormonal therapy,RFS,Recurrence-free survival (days),2007,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0658,No hormonal therapy,RFS,Recurrence-free survival (days),1253,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0659,No hormonal therapy,RFS,Recurrence-free survival (days),1789,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0660,No hormonal therapy,RFS,Recurrence-free survival (days),1707,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0661,No hormonal therapy,RFS,Recurrence-free survival (days),1714,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0662,Hormonal therapy,RFS,Recurrence-free survival (days),1717,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0663,No hormonal therapy,RFS,Recurrence-free survival (days),329,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0664,No hormonal therapy,RFS,Recurrence-free survival (days),1624,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0665,Hormonal therapy,RFS,Recurrence-free survival (days),1600,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0666,No hormonal therapy,RFS,Recurrence-free survival (days),385,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0667,No hormonal therapy,RFS,Recurrence-free survival (days),1475,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0668,No hormonal therapy,RFS,Recurrence-free survival (days),1435,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0669,No hormonal therapy,RFS,Recurrence-free survival (days),541,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0670,Hormonal therapy,RFS,Recurrence-free survival (days),1329,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0671,Hormonal therapy,RFS,Recurrence-free survival (days),1357,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0672,No hormonal therapy,RFS,Recurrence-free survival (days),1343,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0673,No hormonal therapy,RFS,Recurrence-free survival (days),748,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0674,No hormonal therapy,RFS,Recurrence-free survival (days),1090,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0675,Hormonal therapy,RFS,Recurrence-free survival (days),1219,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0676,No hormonal therapy,RFS,Recurrence-free survival (days),553,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0677,Hormonal therapy,RFS,Recurrence-free survival (days),662,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0678,No hormonal therapy,RFS,Recurrence-free survival (days),969,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0679,Hormonal therapy,RFS,Recurrence-free survival (days),974,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0680,No hormonal therapy,RFS,Recurrence-free survival (days),866,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0681,Hormonal therapy,RFS,Recurrence-free survival (days),504,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0682,No hormonal therapy,RFS,Recurrence-free survival (days),721,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0683,Hormonal therapy,RFS,Recurrence-free survival (days),186,DAYS,1,Censored at last follow-up
+GBSG2,GBSG2-0684,No hormonal therapy,RFS,Recurrence-free survival (days),769,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0685,No hormonal therapy,RFS,Recurrence-free survival (days),727,DAYS,0,Recurrence or death
+GBSG2,GBSG2-0686,No hormonal therapy,RFS,Recurrence-free survival (days),1701,DAYS,0,Recurrence or death

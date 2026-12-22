@@ -1,0 +1,687 @@
+STUDYID,USUBJID,TRT01P,AGE,AGEGR1,MENOSTAT,TSIZE,TGRADE,PNODES,PGR,ER
+GBSG2,GBSG2-0001,No hormonal therapy,70,>=65,Post,21,II,3,48,66
+GBSG2,GBSG2-0002,Hormonal therapy,56,50-64,Post,12,II,7,61,77
+GBSG2,GBSG2-0003,Hormonal therapy,58,50-64,Post,35,II,9,52,271
+GBSG2,GBSG2-0004,Hormonal therapy,59,50-64,Post,17,II,4,60,29
+GBSG2,GBSG2-0005,No hormonal therapy,73,>=65,Post,35,II,1,26,65
+GBSG2,GBSG2-0006,No hormonal therapy,32,<50,Pre,57,III,24,0,13
+GBSG2,GBSG2-0007,Hormonal therapy,59,50-64,Post,8,II,2,181,0
+GBSG2,GBSG2-0008,No hormonal therapy,65,>=65,Post,16,II,1,192,25
+GBSG2,GBSG2-0009,No hormonal therapy,80,>=65,Post,39,II,30,0,59
+GBSG2,GBSG2-0010,No hormonal therapy,66,>=65,Post,18,II,7,0,3
+GBSG2,GBSG2-0011,Hormonal therapy,68,>=65,Post,40,II,9,16,20
+GBSG2,GBSG2-0012,Hormonal therapy,71,>=65,Post,21,II,9,0,0
+GBSG2,GBSG2-0013,Hormonal therapy,59,50-64,Post,58,II,1,154,101
+GBSG2,GBSG2-0014,No hormonal therapy,50,50-64,Post,27,III,1,16,12
+GBSG2,GBSG2-0015,Hormonal therapy,70,>=65,Post,22,II,3,113,139
+GBSG2,GBSG2-0016,No hormonal therapy,54,50-64,Post,30,II,1,135,6
+GBSG2,GBSG2-0017,No hormonal therapy,39,<50,Pre,35,I,4,79,28
+GBSG2,GBSG2-0018,Hormonal therapy,66,>=65,Post,23,II,1,112,225
+GBSG2,GBSG2-0019,Hormonal therapy,69,>=65,Post,25,I,1,131,196
+GBSG2,GBSG2-0020,No hormonal therapy,55,50-64,Post,65,I,4,312,76
+GBSG2,GBSG2-0021,No hormonal therapy,56,50-64,Post,22,II,1,28,23
+GBSG2,GBSG2-0022,No hormonal therapy,57,50-64,Post,21,II,2,184,294
+GBSG2,GBSG2-0023,No hormonal therapy,65,>=65,Post,25,III,1,0,0
+GBSG2,GBSG2-0024,Hormonal therapy,70,>=65,Post,15,II,3,89,151
+GBSG2,GBSG2-0025,No hormonal therapy,65,>=65,Post,70,III,26,2,64
+GBSG2,GBSG2-0026,No hormonal therapy,44,<50,Pre,23,II,2,299,35
+GBSG2,GBSG2-0027,Hormonal therapy,59,50-64,Post,23,III,3,8,0
+GBSG2,GBSG2-0028,No hormonal therapy,43,<50,Pre,35,II,4,37,5
+GBSG2,GBSG2-0029,Hormonal therapy,53,50-64,Post,58,II,1,0,0
+GBSG2,GBSG2-0030,No hormonal therapy,32,<50,Pre,25,II,2,36,10
+GBSG2,GBSG2-0031,No hormonal therapy,45,<50,Pre,45,III,2,0,0
+GBSG2,GBSG2-0032,No hormonal therapy,36,<50,Pre,44,III,2,6,5
+GBSG2,GBSG2-0033,Hormonal therapy,57,50-64,Post,35,III,1,1490,209
+GBSG2,GBSG2-0034,No hormonal therapy,55,50-64,Post,25,I,2,26,53
+GBSG2,GBSG2-0035,No hormonal therapy,34,<50,Pre,15,II,5,103,118
+GBSG2,GBSG2-0036,Hormonal therapy,58,50-64,Post,35,II,2,38,18
+GBSG2,GBSG2-0037,No hormonal therapy,62,50-64,Post,22,II,12,0,8
+GBSG2,GBSG2-0038,No hormonal therapy,64,50-64,Post,25,I,9,67,86
+GBSG2,GBSG2-0039,No hormonal therapy,53,50-64,Post,23,II,3,13,7
+GBSG2,GBSG2-0040,No hormonal therapy,53,50-64,Post,13,II,8,423,175
+GBSG2,GBSG2-0041,No hormonal therapy,65,>=65,Post,52,III,7,25,155
+GBSG2,GBSG2-0042,No hormonal therapy,45,<50,Pre,38,II,38,160,5
+GBSG2,GBSG2-0043,No hormonal therapy,58,50-64,Post,42,III,1,0,0
+GBSG2,GBSG2-0044,Hormonal therapy,68,>=65,Post,23,II,1,27,5
+GBSG2,GBSG2-0045,Hormonal therapy,67,>=65,Post,25,II,1,15,55
+GBSG2,GBSG2-0046,No hormonal therapy,59,50-64,Post,25,I,2,33,51
+GBSG2,GBSG2-0047,No hormonal therapy,65,>=65,Post,20,II,1,6,6
+GBSG2,GBSG2-0048,Hormonal therapy,34,<50,Pre,30,III,12,0,5
+GBSG2,GBSG2-0049,Hormonal therapy,65,>=65,Post,18,II,5,133,175
+GBSG2,GBSG2-0050,No hormonal therapy,61,50-64,Post,30,II,9,41,51
+GBSG2,GBSG2-0051,Hormonal therapy,61,50-64,Post,25,II,1,21,172
+GBSG2,GBSG2-0052,No hormonal therapy,46,<50,Post,25,II,1,2,0
+GBSG2,GBSG2-0053,No hormonal therapy,63,50-64,Post,25,II,1,86,366
+GBSG2,GBSG2-0054,Hormonal therapy,45,<50,Pre,19,II,7,19,0
+GBSG2,GBSG2-0055,No hormonal therapy,46,<50,Pre,35,II,7,67,44
+GBSG2,GBSG2-0056,No hormonal therapy,63,50-64,Post,40,II,3,5,8
+GBSG2,GBSG2-0057,Hormonal therapy,53,50-64,Pre,21,II,9,29,9
+GBSG2,GBSG2-0058,Hormonal therapy,43,<50,Post,40,I,4,233,19
+GBSG2,GBSG2-0059,No hormonal therapy,31,<50,Pre,23,II,4,20,0
+GBSG2,GBSG2-0060,Hormonal therapy,71,>=65,Post,15,II,9,85,9
+GBSG2,GBSG2-0061,Hormonal therapy,59,50-64,Post,28,II,18,0,7
+GBSG2,GBSG2-0062,No hormonal therapy,62,50-64,Post,15,II,4,22,70
+GBSG2,GBSG2-0063,No hormonal therapy,54,50-64,Post,30,II,2,31,11
+GBSG2,GBSG2-0064,No hormonal therapy,46,<50,Pre,25,II,13,82,20
+GBSG2,GBSG2-0065,Hormonal therapy,53,50-64,Post,25,II,2,9,1
+GBSG2,GBSG2-0066,No hormonal therapy,45,<50,Pre,10,II,1,14,3
+GBSG2,GBSG2-0067,No hormonal therapy,48,<50,Pre,30,II,4,19,4
+GBSG2,GBSG2-0068,No hormonal therapy,32,<50,Pre,20,II,5,55,41
+GBSG2,GBSG2-0069,No hormonal therapy,30,<50,Pre,12,II,11,4,3
+GBSG2,GBSG2-0070,No hormonal therapy,53,50-64,Post,16,III,1,1,1
+GBSG2,GBSG2-0071,No hormonal therapy,42,<50,Pre,12,II,6,388,30
+GBSG2,GBSG2-0072,No hormonal therapy,48,<50,Pre,35,II,1,41,61
+GBSG2,GBSG2-0073,Hormonal therapy,54,50-64,Post,30,II,6,15,81
+GBSG2,GBSG2-0074,No hormonal therapy,56,50-64,Post,25,II,11,0,36
+GBSG2,GBSG2-0075,No hormonal therapy,51,50-64,Pre,25,II,16,91,31
+GBSG2,GBSG2-0076,No hormonal therapy,68,>=65,Post,18,II,14,0,2
+GBSG2,GBSG2-0077,No hormonal therapy,46,<50,Pre,21,II,3,73,13
+GBSG2,GBSG2-0078,No hormonal therapy,41,<50,Pre,15,II,4,11,11
+GBSG2,GBSG2-0079,No hormonal therapy,48,<50,Pre,16,III,10,0,0
+GBSG2,GBSG2-0080,No hormonal therapy,55,50-64,Pre,23,II,3,295,34
+GBSG2,GBSG2-0081,No hormonal therapy,52,50-64,Pre,36,II,6,6,16
+GBSG2,GBSG2-0082,No hormonal therapy,36,<50,Pre,8,III,1,10,0
+GBSG2,GBSG2-0083,No hormonal therapy,44,<50,Pre,25,III,6,5,2
+GBSG2,GBSG2-0084,No hormonal therapy,47,<50,Post,20,III,6,408,36
+GBSG2,GBSG2-0085,Hormonal therapy,47,<50,Post,40,III,6,187,24
+GBSG2,GBSG2-0086,Hormonal therapy,59,50-64,Post,23,II,1,13,20
+GBSG2,GBSG2-0087,No hormonal therapy,65,>=65,Post,10,II,3,42,59
+GBSG2,GBSG2-0088,No hormonal therapy,42,<50,Pre,25,II,7,0,2
+GBSG2,GBSG2-0089,No hormonal therapy,63,50-64,Post,32,II,16,7,132
+GBSG2,GBSG2-0090,No hormonal therapy,40,<50,Pre,22,II,2,13,18
+GBSG2,GBSG2-0091,Hormonal therapy,62,50-64,Post,50,II,11,1,2
+GBSG2,GBSG2-0092,No hormonal therapy,55,50-64,Post,40,I,2,64,81
+GBSG2,GBSG2-0093,Hormonal therapy,47,<50,Pre,45,II,2,264,59
+GBSG2,GBSG2-0094,No hormonal therapy,63,50-64,Post,23,II,3,22,32
+GBSG2,GBSG2-0095,No hormonal therapy,69,>=65,Post,20,II,2,154,191
+GBSG2,GBSG2-0096,No hormonal therapy,43,<50,Pre,21,II,1,206,87
+GBSG2,GBSG2-0097,No hormonal therapy,59,50-64,Post,24,II,14,2,22
+GBSG2,GBSG2-0098,No hormonal therapy,75,>=65,Post,50,II,1,170,317
+GBSG2,GBSG2-0099,Hormonal therapy,41,<50,Pre,40,II,4,100,100
+GBSG2,GBSG2-0100,No hormonal therapy,47,<50,Pre,36,III,2,154,99
+GBSG2,GBSG2-0101,No hormonal therapy,43,<50,Pre,80,II,20,2,25
+GBSG2,GBSG2-0102,No hormonal therapy,42,<50,Pre,30,III,4,65,81
+GBSG2,GBSG2-0103,No hormonal therapy,46,<50,Pre,35,I,5,100,0
+GBSG2,GBSG2-0104,No hormonal therapy,65,>=65,Post,58,II,11,390,119
+GBSG2,GBSG2-0105,No hormonal therapy,59,50-64,Post,30,II,3,0,2
+GBSG2,GBSG2-0106,No hormonal therapy,48,<50,Pre,70,II,7,8,0
+GBSG2,GBSG2-0107,No hormonal therapy,44,<50,Pre,27,II,3,525,61
+GBSG2,GBSG2-0108,No hormonal therapy,53,50-64,Post,25,II,13,77,131
+GBSG2,GBSG2-0109,No hormonal therapy,53,50-64,Post,25,II,2,54,58
+GBSG2,GBSG2-0110,No hormonal therapy,60,50-64,Pre,23,II,3,136,507
+GBSG2,GBSG2-0111,No hormonal therapy,64,50-64,Post,24,II,2,206,304
+GBSG2,GBSG2-0112,No hormonal therapy,56,50-64,Post,8,II,1,110,0
+GBSG2,GBSG2-0113,No hormonal therapy,66,>=65,Post,30,II,16,0,508
+GBSG2,GBSG2-0114,No hormonal therapy,50,50-64,Pre,30,II,1,183,243
+GBSG2,GBSG2-0115,Hormonal therapy,63,50-64,Post,22,II,9,64,19
+GBSG2,GBSG2-0116,No hormonal therapy,61,50-64,Post,60,II,51,45,38
+GBSG2,GBSG2-0117,No hormonal therapy,46,<50,Pre,26,I,3,33,68
+GBSG2,GBSG2-0118,Hormonal therapy,63,50-64,Post,23,II,3,3,2
+GBSG2,GBSG2-0119,No hormonal therapy,49,<50,Pre,55,II,7,0,0
+GBSG2,GBSG2-0120,No hormonal therapy,33,<50,Pre,35,III,1,26,0
+GBSG2,GBSG2-0121,No hormonal therapy,50,50-64,Post,52,II,1,0,0
+GBSG2,GBSG2-0122,No hormonal therapy,45,<50,Pre,29,II,1,0,0
+GBSG2,GBSG2-0123,No hormonal therapy,51,50-64,Pre,20,II,1,0,0
+GBSG2,GBSG2-0124,No hormonal therapy,39,<50,Pre,30,III,1,0,0
+GBSG2,GBSG2-0125,Hormonal therapy,56,50-64,Post,40,II,3,0,3
+GBSG2,GBSG2-0126,No hormonal therapy,60,50-64,Post,15,II,2,84,93
+GBSG2,GBSG2-0127,Hormonal therapy,47,<50,Pre,35,III,17,14,3
+GBSG2,GBSG2-0128,No hormonal therapy,58,50-64,Post,50,II,7,77,77
+GBSG2,GBSG2-0129,Hormonal therapy,56,50-64,Pre,21,II,3,111,20
+GBSG2,GBSG2-0130,Hormonal therapy,54,50-64,Post,21,II,1,7,139
+GBSG2,GBSG2-0131,Hormonal therapy,56,50-64,Post,40,II,3,0,59
+GBSG2,GBSG2-0132,No hormonal therapy,57,50-64,Post,26,II,1,166,521
+GBSG2,GBSG2-0133,No hormonal therapy,53,50-64,Post,10,II,1,17,61
+GBSG2,GBSG2-0134,No hormonal therapy,31,<50,Pre,60,II,7,542,77
+GBSG2,GBSG2-0135,Hormonal therapy,41,<50,Pre,80,II,1,0,0
+GBSG2,GBSG2-0136,Hormonal therapy,66,>=65,Post,33,II,3,0,0
+GBSG2,GBSG2-0137,Hormonal therapy,37,<50,Pre,25,II,1,235,38
+GBSG2,GBSG2-0138,No hormonal therapy,66,>=65,Post,15,II,1,252,185
+GBSG2,GBSG2-0139,No hormonal therapy,48,<50,Pre,45,III,1,0,0
+GBSG2,GBSG2-0140,No hormonal therapy,44,<50,Pre,21,II,3,1600,70
+GBSG2,GBSG2-0141,No hormonal therapy,51,50-64,Pre,50,II,9,0,0
+GBSG2,GBSG2-0142,No hormonal therapy,57,50-64,Post,20,II,3,39,83
+GBSG2,GBSG2-0143,No hormonal therapy,65,>=65,Post,17,I,1,935,200
+GBSG2,GBSG2-0144,Hormonal therapy,40,<50,Pre,30,II,2,320,30
+GBSG2,GBSG2-0145,Hormonal therapy,62,50-64,Post,19,II,1,35,1060
+GBSG2,GBSG2-0146,Hormonal therapy,64,50-64,Post,30,III,12,0,0
+GBSG2,GBSG2-0147,No hormonal therapy,46,<50,Pre,12,II,3,175,80
+GBSG2,GBSG2-0148,Hormonal therapy,62,50-64,Post,25,II,1,35,185
+GBSG2,GBSG2-0149,No hormonal therapy,44,<50,Pre,30,II,7,110,20
+GBSG2,GBSG2-0150,No hormonal therapy,69,>=65,Post,27,I,3,140,350
+GBSG2,GBSG2-0151,No hormonal therapy,48,<50,Pre,15,II,6,0,110
+GBSG2,GBSG2-0152,No hormonal therapy,47,<50,Post,12,II,2,0,50
+GBSG2,GBSG2-0153,Hormonal therapy,64,50-64,Post,26,II,5,370,220
+GBSG2,GBSG2-0154,No hormonal therapy,58,50-64,Post,52,III,5,0,0
+GBSG2,GBSG2-0155,Hormonal therapy,65,>=65,Post,30,II,5,85,365
+GBSG2,GBSG2-0156,No hormonal therapy,40,<50,Pre,40,II,5,50,75
+GBSG2,GBSG2-0157,Hormonal therapy,62,50-64,Post,21,II,2,0,0
+GBSG2,GBSG2-0158,No hormonal therapy,55,50-64,Post,20,III,16,0,0
+GBSG2,GBSG2-0159,No hormonal therapy,62,50-64,Post,25,III,5,0,0
+GBSG2,GBSG2-0160,No hormonal therapy,29,<50,Pre,12,II,4,32,150
+GBSG2,GBSG2-0161,No hormonal therapy,38,<50,Pre,18,III,5,141,105
+GBSG2,GBSG2-0162,No hormonal therapy,52,50-64,Pre,20,I,1,78,14
+GBSG2,GBSG2-0163,No hormonal therapy,47,<50,Post,55,II,18,29,87
+GBSG2,GBSG2-0164,No hormonal therapy,53,50-64,Pre,75,III,19,375,107
+GBSG2,GBSG2-0165,No hormonal therapy,37,<50,Pre,15,I,1,162,22
+GBSG2,GBSG2-0166,No hormonal therapy,63,50-64,Post,60,II,15,180,12
+GBSG2,GBSG2-0167,No hormonal therapy,63,50-64,Post,45,III,7,20,93
+GBSG2,GBSG2-0168,No hormonal therapy,59,50-64,Post,22,II,2,23,235
+GBSG2,GBSG2-0169,No hormonal therapy,48,<50,Pre,30,II,15,250,45
+GBSG2,GBSG2-0170,No hormonal therapy,33,<50,Pre,15,III,33,66,8
+GBSG2,GBSG2-0171,No hormonal therapy,38,<50,Pre,57,III,9,18,62
+GBSG2,GBSG2-0172,No hormonal therapy,32,<50,Pre,28,II,12,33,107
+GBSG2,GBSG2-0173,No hormonal therapy,31,<50,Pre,28,II,2,349,189
+GBSG2,GBSG2-0174,No hormonal therapy,53,50-64,Post,48,II,7,254,117
+GBSG2,GBSG2-0175,No hormonal therapy,47,<50,Pre,30,II,1,422,89
+GBSG2,GBSG2-0176,No hormonal therapy,40,<50,Pre,24,I,3,25,11
+GBSG2,GBSG2-0177,Hormonal therapy,64,50-64,Post,19,II,1,19,9
+GBSG2,GBSG2-0178,Hormonal therapy,49,<50,Post,56,I,3,356,64
+GBSG2,GBSG2-0179,No hormonal therapy,53,50-64,Post,52,II,9,6,29
+GBSG2,GBSG2-0180,Hormonal therapy,70,>=65,Post,18,II,1,107,307
+GBSG2,GBSG2-0181,Hormonal therapy,61,50-64,Post,22,II,2,6,173
+GBSG2,GBSG2-0182,No hormonal therapy,43,<50,Pre,30,II,1,22,0
+GBSG2,GBSG2-0183,Hormonal therapy,74,>=65,Post,20,II,1,462,240
+GBSG2,GBSG2-0184,Hormonal therapy,58,50-64,Post,18,I,2,74,67
+GBSG2,GBSG2-0185,Hormonal therapy,49,<50,Pre,20,II,6,56,98
+GBSG2,GBSG2-0186,Hormonal therapy,61,50-64,Post,35,III,2,23,9
+GBSG2,GBSG2-0187,No hormonal therapy,66,>=65,Post,40,III,16,21,412
+GBSG2,GBSG2-0188,Hormonal therapy,66,>=65,Post,20,III,3,54,17
+GBSG2,GBSG2-0189,No hormonal therapy,59,50-64,Post,23,II,2,88,38
+GBSG2,GBSG2-0190,No hormonal therapy,51,50-64,Post,70,III,6,28,5
+GBSG2,GBSG2-0191,Hormonal therapy,71,>=65,Post,18,II,2,31,9
+GBSG2,GBSG2-0192,No hormonal therapy,46,<50,Pre,50,III,10,44,4
+GBSG2,GBSG2-0193,No hormonal therapy,52,50-64,Pre,40,III,6,32,5
+GBSG2,GBSG2-0194,Hormonal therapy,60,50-64,Post,16,II,1,184,51
+GBSG2,GBSG2-0195,No hormonal therapy,60,50-64,Post,50,II,7,65,30
+GBSG2,GBSG2-0196,Hormonal therapy,67,>=65,Post,27,II,4,1118,753
+GBSG2,GBSG2-0197,No hormonal therapy,54,50-64,Post,30,III,3,1,0
+GBSG2,GBSG2-0198,No hormonal therapy,55,50-64,Post,12,II,1,63,19
+GBSG2,GBSG2-0199,No hormonal therapy,38,<50,Pre,20,II,9,24,34
+GBSG2,GBSG2-0200,Hormonal therapy,52,50-64,Post,25,II,13,31,196
+GBSG2,GBSG2-0201,No hormonal therapy,43,<50,Pre,30,II,3,45,11
+GBSG2,GBSG2-0202,No hormonal therapy,50,50-64,Pre,22,I,1,135,111
+GBSG2,GBSG2-0203,Hormonal therapy,61,50-64,Post,25,I,2,32,144
+GBSG2,GBSG2-0204,No hormonal therapy,62,50-64,Post,20,II,2,7,9
+GBSG2,GBSG2-0205,No hormonal therapy,46,<50,Pre,30,III,1,36,33
+GBSG2,GBSG2-0206,No hormonal therapy,50,50-64,Pre,25,III,1,20,13
+GBSG2,GBSG2-0207,No hormonal therapy,52,50-64,Post,20,III,10,7,8
+GBSG2,GBSG2-0208,No hormonal therapy,45,<50,Pre,20,II,2,64,48
+GBSG2,GBSG2-0209,No hormonal therapy,52,50-64,Post,10,II,3,109,12
+GBSG2,GBSG2-0210,No hormonal therapy,51,50-64,Post,120,II,12,3,1
+GBSG2,GBSG2-0211,No hormonal therapy,66,>=65,Post,28,II,2,488,298
+GBSG2,GBSG2-0212,No hormonal therapy,50,50-64,Pre,35,I,1,408,44
+GBSG2,GBSG2-0213,Hormonal therapy,60,50-64,Post,32,I,3,104,203
+GBSG2,GBSG2-0214,No hormonal therapy,61,50-64,Post,20,II,5,25,75
+GBSG2,GBSG2-0215,Hormonal therapy,64,50-64,Post,45,III,5,1,8
+GBSG2,GBSG2-0216,No hormonal therapy,64,50-64,Post,17,I,1,227,0
+GBSG2,GBSG2-0217,No hormonal therapy,51,50-64,Post,35,III,1,6,1
+GBSG2,GBSG2-0218,Hormonal therapy,63,50-64,Post,30,II,7,0,0
+GBSG2,GBSG2-0219,No hormonal therapy,62,50-64,Post,12,II,7,0,0
+GBSG2,GBSG2-0220,Hormonal therapy,65,>=65,Post,18,III,1,0,0
+GBSG2,GBSG2-0221,Hormonal therapy,67,>=65,Post,20,II,1,0,0
+GBSG2,GBSG2-0222,No hormonal therapy,62,50-64,Post,30,II,1,8,371
+GBSG2,GBSG2-0223,Hormonal therapy,48,<50,Pre,25,II,1,235,33
+GBSG2,GBSG2-0224,No hormonal therapy,67,>=65,Post,25,II,1,6,19
+GBSG2,GBSG2-0225,No hormonal therapy,46,<50,Pre,11,II,2,0,0
+GBSG2,GBSG2-0226,Hormonal therapy,56,50-64,Post,20,I,1,2,334
+GBSG2,GBSG2-0227,Hormonal therapy,72,>=65,Post,34,III,36,2,1091
+GBSG2,GBSG2-0228,Hormonal therapy,50,50-64,Post,70,II,19,10,57
+GBSG2,GBSG2-0229,No hormonal therapy,58,50-64,Post,21,III,2,1,1
+GBSG2,GBSG2-0230,No hormonal therapy,63,50-64,Post,21,II,1,0,378
+GBSG2,GBSG2-0231,No hormonal therapy,45,<50,Post,15,II,6,1,162
+GBSG2,GBSG2-0232,No hormonal therapy,46,<50,Pre,21,III,1,7,109
+GBSG2,GBSG2-0233,Hormonal therapy,58,50-64,Post,18,II,3,64,418
+GBSG2,GBSG2-0234,Hormonal therapy,60,50-64,Post,39,III,9,0,0
+GBSG2,GBSG2-0235,No hormonal therapy,53,50-64,Post,30,III,1,1,4
+GBSG2,GBSG2-0236,Hormonal therapy,63,50-64,Post,21,II,1,26,30
+GBSG2,GBSG2-0237,No hormonal therapy,60,50-64,Post,35,II,12,41,62
+GBSG2,GBSG2-0238,No hormonal therapy,33,<50,Pre,25,II,8,96,13
+GBSG2,GBSG2-0239,Hormonal therapy,63,50-64,Post,19,II,5,18,38
+GBSG2,GBSG2-0240,No hormonal therapy,70,>=65,Post,16,II,2,126,338
+GBSG2,GBSG2-0241,Hormonal therapy,60,50-64,Post,30,II,2,92,18
+GBSG2,GBSG2-0242,Hormonal therapy,54,50-64,Post,25,II,1,5,57
+GBSG2,GBSG2-0243,Hormonal therapy,64,50-64,Post,25,III,3,56,272
+GBSG2,GBSG2-0244,No hormonal therapy,57,50-64,Post,55,III,6,22,186
+GBSG2,GBSG2-0245,Hormonal therapy,50,50-64,Post,21,I,1,82,2
+GBSG2,GBSG2-0246,No hormonal therapy,53,50-64,Post,20,II,1,1,1
+GBSG2,GBSG2-0247,No hormonal therapy,77,>=65,Post,20,III,4,94,325
+GBSG2,GBSG2-0248,Hormonal therapy,47,<50,Pre,60,II,15,5,38
+GBSG2,GBSG2-0249,No hormonal therapy,41,<50,Pre,20,II,4,8,38
+GBSG2,GBSG2-0250,Hormonal therapy,47,<50,Pre,30,II,5,12,11
+GBSG2,GBSG2-0251,Hormonal therapy,63,50-64,Post,25,II,2,8,195
+GBSG2,GBSG2-0252,No hormonal therapy,48,<50,Pre,22,II,4,26,29
+GBSG2,GBSG2-0253,No hormonal therapy,40,<50,Pre,15,II,1,204,138
+GBSG2,GBSG2-0254,Hormonal therapy,57,50-64,Post,30,II,8,40,40
+GBSG2,GBSG2-0255,No hormonal therapy,47,<50,Pre,40,II,2,33,59
+GBSG2,GBSG2-0256,No hormonal therapy,46,<50,Pre,22,II,4,24,74
+GBSG2,GBSG2-0257,Hormonal therapy,58,50-64,Post,35,III,7,0,0
+GBSG2,GBSG2-0258,Hormonal therapy,51,50-64,Pre,25,II,1,167,109
+GBSG2,GBSG2-0259,Hormonal therapy,62,50-64,Post,23,II,2,0,14
+GBSG2,GBSG2-0260,No hormonal therapy,50,50-64,Pre,60,III,4,0,0
+GBSG2,GBSG2-0261,Hormonal therapy,65,>=65,Post,30,II,5,0,36
+GBSG2,GBSG2-0262,Hormonal therapy,59,50-64,Post,30,II,8,0,0
+GBSG2,GBSG2-0263,No hormonal therapy,49,<50,Pre,18,II,2,0,0
+GBSG2,GBSG2-0264,Hormonal therapy,52,50-64,Post,25,II,13,0,0
+GBSG2,GBSG2-0265,No hormonal therapy,45,<50,Pre,30,II,1,0,0
+GBSG2,GBSG2-0266,No hormonal therapy,49,<50,Post,14,II,1,0,0
+GBSG2,GBSG2-0267,No hormonal therapy,58,50-64,Post,45,III,4,0,0
+GBSG2,GBSG2-0268,No hormonal therapy,25,<50,Pre,22,II,2,250,87
+GBSG2,GBSG2-0269,No hormonal therapy,50,50-64,Pre,30,III,6,0,0
+GBSG2,GBSG2-0270,No hormonal therapy,43,<50,Pre,27,II,1,23,9
+GBSG2,GBSG2-0271,No hormonal therapy,46,<50,Pre,12,II,1,6,49
+GBSG2,GBSG2-0272,Hormonal therapy,64,50-64,Post,24,III,5,366,201
+GBSG2,GBSG2-0273,Hormonal therapy,63,50-64,Post,43,II,5,21,174
+GBSG2,GBSG2-0274,No hormonal therapy,40,<50,Pre,35,II,2,279,99
+GBSG2,GBSG2-0275,Hormonal therapy,57,50-64,Post,22,II,4,16,5
+GBSG2,GBSG2-0276,Hormonal therapy,58,50-64,Post,56,I,11,51,50
+GBSG2,GBSG2-0277,Hormonal therapy,62,50-64,Post,25,III,4,12,49
+GBSG2,GBSG2-0278,Hormonal therapy,50,50-64,Pre,42,I,2,238,26
+GBSG2,GBSG2-0279,No hormonal therapy,49,<50,Post,30,II,4,40,177
+GBSG2,GBSG2-0280,No hormonal therapy,64,50-64,Post,24,II,2,41,80
+GBSG2,GBSG2-0281,Hormonal therapy,66,>=65,Post,15,II,2,15,42
+GBSG2,GBSG2-0282,Hormonal therapy,37,<50,Pre,30,II,4,104,107
+GBSG2,GBSG2-0283,No hormonal therapy,60,50-64,Post,18,III,2,12,8
+GBSG2,GBSG2-0284,Hormonal therapy,63,50-64,Post,23,III,12,3,2
+GBSG2,GBSG2-0285,No hormonal therapy,51,50-64,Pre,12,I,2,55,64
+GBSG2,GBSG2-0286,Hormonal therapy,49,<50,Pre,28,I,4,364,120
+GBSG2,GBSG2-0287,Hormonal therapy,57,50-64,Post,7,II,1,1,1
+GBSG2,GBSG2-0288,Hormonal therapy,68,>=65,Post,14,II,6,40,68
+GBSG2,GBSG2-0289,No hormonal therapy,47,<50,Pre,25,II,1,199,134
+GBSG2,GBSG2-0290,No hormonal therapy,51,50-64,Post,13,II,5,89,134
+GBSG2,GBSG2-0291,Hormonal therapy,49,<50,Pre,19,I,5,69,14
+GBSG2,GBSG2-0292,No hormonal therapy,63,50-64,Post,28,II,4,258,46
+GBSG2,GBSG2-0293,Hormonal therapy,64,50-64,Post,15,II,1,340,71
+GBSG2,GBSG2-0294,No hormonal therapy,65,>=65,Post,24,II,1,328,115
+GBSG2,GBSG2-0295,Hormonal therapy,63,50-64,Post,13,II,1,124,361
+GBSG2,GBSG2-0296,No hormonal therapy,33,<50,Pre,23,III,10,2,3
+GBSG2,GBSG2-0297,No hormonal therapy,44,<50,Pre,35,II,6,26,4
+GBSG2,GBSG2-0298,No hormonal therapy,47,<50,Pre,13,II,3,242,14
+GBSG2,GBSG2-0299,No hormonal therapy,46,<50,Pre,19,I,11,56,24
+GBSG2,GBSG2-0300,No hormonal therapy,52,50-64,Pre,26,II,1,258,10
+GBSG2,GBSG2-0301,No hormonal therapy,62,50-64,Post,55,III,8,3,2
+GBSG2,GBSG2-0302,Hormonal therapy,61,50-64,Post,24,II,2,28,50
+GBSG2,GBSG2-0303,No hormonal therapy,60,50-64,Post,27,II,6,401,159
+GBSG2,GBSG2-0304,Hormonal therapy,67,>=65,Post,44,II,10,431,267
+GBSG2,GBSG2-0305,No hormonal therapy,47,<50,Pre,78,II,14,168,53
+GBSG2,GBSG2-0306,No hormonal therapy,70,>=65,Post,38,III,2,24,15
+GBSG2,GBSG2-0307,No hormonal therapy,50,50-64,Pre,11,I,1,10,11
+GBSG2,GBSG2-0308,Hormonal therapy,62,50-64,Post,20,II,1,11,6
+GBSG2,GBSG2-0309,No hormonal therapy,58,50-64,Post,30,III,13,7,46
+GBSG2,GBSG2-0310,No hormonal therapy,59,50-64,Post,20,II,1,2,4
+GBSG2,GBSG2-0311,No hormonal therapy,45,<50,Pre,18,I,1,56,40
+GBSG2,GBSG2-0312,No hormonal therapy,45,<50,Pre,30,II,3,345,31
+GBSG2,GBSG2-0313,No hormonal therapy,41,<50,Pre,34,II,10,25,10
+GBSG2,GBSG2-0314,Hormonal therapy,54,50-64,Post,29,II,10,26,284
+GBSG2,GBSG2-0315,No hormonal therapy,50,50-64,Pre,29,I,2,90,30
+GBSG2,GBSG2-0316,Hormonal therapy,52,50-64,Post,20,II,1,1,8
+GBSG2,GBSG2-0317,No hormonal therapy,59,50-64,Post,45,II,6,739,526
+GBSG2,GBSG2-0318,Hormonal therapy,60,50-64,Post,24,III,7,10,10
+GBSG2,GBSG2-0319,Hormonal therapy,51,50-64,Pre,30,III,2,1152,38
+GBSG2,GBSG2-0320,No hormonal therapy,56,50-64,Post,40,III,1,0,3
+GBSG2,GBSG2-0321,No hormonal therapy,48,<50,Pre,20,III,7,0,0
+GBSG2,GBSG2-0322,No hormonal therapy,49,<50,Pre,45,III,6,0,22
+GBSG2,GBSG2-0323,Hormonal therapy,47,<50,Pre,42,II,7,164,204
+GBSG2,GBSG2-0324,No hormonal therapy,37,<50,Pre,50,III,2,170,130
+GBSG2,GBSG2-0325,No hormonal therapy,54,50-64,Pre,35,II,2,145,16
+GBSG2,GBSG2-0326,No hormonal therapy,49,<50,Pre,35,II,7,3,0
+GBSG2,GBSG2-0327,No hormonal therapy,54,50-64,Post,28,III,4,1,2
+GBSG2,GBSG2-0328,No hormonal therapy,44,<50,Pre,29,II,1,27,23
+GBSG2,GBSG2-0329,Hormonal therapy,38,<50,Pre,18,II,4,28,5
+GBSG2,GBSG2-0330,Hormonal therapy,51,50-64,Pre,34,II,3,13,12
+GBSG2,GBSG2-0331,No hormonal therapy,59,50-64,Post,8,II,5,1,30
+GBSG2,GBSG2-0332,Hormonal therapy,52,50-64,Post,49,III,6,8,5
+GBSG2,GBSG2-0333,Hormonal therapy,64,50-64,Post,32,II,4,402,372
+GBSG2,GBSG2-0334,No hormonal therapy,55,50-64,Post,37,II,1,82,234
+GBSG2,GBSG2-0335,No hormonal therapy,61,50-64,Post,22,II,2,179,124
+GBSG2,GBSG2-0336,Hormonal therapy,44,<50,Pre,28,III,17,2,3
+GBSG2,GBSG2-0337,No hormonal therapy,38,<50,Pre,24,II,3,13,5
+GBSG2,GBSG2-0338,Hormonal therapy,43,<50,Pre,11,I,1,126,22
+GBSG2,GBSG2-0339,No hormonal therapy,65,>=65,Post,36,III,2,9,7
+GBSG2,GBSG2-0340,Hormonal therapy,59,50-64,Post,48,III,1,5,17
+GBSG2,GBSG2-0341,No hormonal therapy,38,<50,Pre,31,I,10,365,206
+GBSG2,GBSG2-0342,No hormonal therapy,47,<50,Pre,25,II,3,18,42
+GBSG2,GBSG2-0343,No hormonal therapy,59,50-64,Post,35,II,5,5,125
+GBSG2,GBSG2-0344,Hormonal therapy,47,<50,Post,30,I,9,114,26
+GBSG2,GBSG2-0345,No hormonal therapy,36,<50,Pre,25,II,2,70,22
+GBSG2,GBSG2-0346,No hormonal therapy,47,<50,Pre,24,II,20,30,8
+GBSG2,GBSG2-0347,No hormonal therapy,38,<50,Pre,23,III,3,14,6
+GBSG2,GBSG2-0348,Hormonal therapy,50,50-64,Post,23,II,8,98,30
+GBSG2,GBSG2-0349,No hormonal therapy,44,<50,Pre,5,II,10,11,10
+GBSG2,GBSG2-0350,No hormonal therapy,54,50-64,Post,22,II,2,211,129
+GBSG2,GBSG2-0351,No hormonal therapy,52,50-64,Pre,30,II,12,11,20
+GBSG2,GBSG2-0352,No hormonal therapy,34,<50,Pre,3,III,1,14,11
+GBSG2,GBSG2-0353,No hormonal therapy,64,50-64,Post,33,III,3,20,14
+GBSG2,GBSG2-0354,Hormonal therapy,54,50-64,Post,19,III,9,9,2
+GBSG2,GBSG2-0355,No hormonal therapy,65,>=65,Post,27,II,4,148,191
+GBSG2,GBSG2-0356,No hormonal therapy,49,<50,Pre,24,II,11,106,62
+GBSG2,GBSG2-0357,Hormonal therapy,70,>=65,Post,17,I,1,142,329
+GBSG2,GBSG2-0358,Hormonal therapy,47,<50,Pre,30,I,3,195,45
+GBSG2,GBSG2-0359,No hormonal therapy,51,50-64,Pre,20,II,1,77,89
+GBSG2,GBSG2-0360,No hormonal therapy,63,50-64,Post,15,III,5,0,0
+GBSG2,GBSG2-0361,No hormonal therapy,36,<50,Pre,30,III,2,0,0
+GBSG2,GBSG2-0362,Hormonal therapy,63,50-64,Post,34,II,12,223,236
+GBSG2,GBSG2-0363,No hormonal therapy,47,<50,Pre,70,II,5,796,24
+GBSG2,GBSG2-0364,No hormonal therapy,51,50-64,Pre,21,III,1,0,0
+GBSG2,GBSG2-0365,Hormonal therapy,62,50-64,Post,30,II,1,88,544
+GBSG2,GBSG2-0366,No hormonal therapy,56,50-64,Post,40,III,3,0,0
+GBSG2,GBSG2-0367,No hormonal therapy,62,50-64,Post,33,I,5,239,76
+GBSG2,GBSG2-0368,Hormonal therapy,61,50-64,Post,30,II,8,472,293
+GBSG2,GBSG2-0369,Hormonal therapy,55,50-64,Post,15,III,3,97,194
+GBSG2,GBSG2-0370,Hormonal therapy,56,50-64,Post,11,II,1,270,369
+GBSG2,GBSG2-0371,No hormonal therapy,69,>=65,Post,22,II,8,282,191
+GBSG2,GBSG2-0372,No hormonal therapy,57,50-64,Post,25,II,3,48,65
+GBSG2,GBSG2-0373,No hormonal therapy,27,<50,Pre,22,II,1,56,99
+GBSG2,GBSG2-0374,No hormonal therapy,38,<50,Pre,25,II,1,102,11
+GBSG2,GBSG2-0375,No hormonal therapy,42,<50,Pre,25,III,2,11,10
+GBSG2,GBSG2-0376,No hormonal therapy,69,>=65,Post,19,I,3,73,386
+GBSG2,GBSG2-0377,No hormonal therapy,61,50-64,Post,50,II,4,10,10
+GBSG2,GBSG2-0378,No hormonal therapy,53,50-64,Pre,13,III,3,10,20
+GBSG2,GBSG2-0379,No hormonal therapy,50,50-64,Pre,25,III,1,24,85
+GBSG2,GBSG2-0380,No hormonal therapy,52,50-64,Pre,27,II,5,0,8
+GBSG2,GBSG2-0381,No hormonal therapy,47,<50,Pre,38,II,2,58,10
+GBSG2,GBSG2-0382,No hormonal therapy,65,>=65,Post,27,II,19,23,13
+GBSG2,GBSG2-0383,No hormonal therapy,48,<50,Pre,38,II,3,92,41
+GBSG2,GBSG2-0384,No hormonal therapy,61,50-64,Post,38,II,17,46,52
+GBSG2,GBSG2-0385,Hormonal therapy,47,<50,Pre,12,II,1,110,14
+GBSG2,GBSG2-0386,No hormonal therapy,46,<50,Post,20,II,11,680,152
+GBSG2,GBSG2-0387,Hormonal therapy,59,50-64,Post,15,II,1,30,122
+GBSG2,GBSG2-0388,Hormonal therapy,60,50-64,Post,22,III,1,218,442
+GBSG2,GBSG2-0389,No hormonal therapy,65,>=65,Post,33,II,6,11,28
+GBSG2,GBSG2-0390,Hormonal therapy,44,<50,Pre,28,II,1,0,0
+GBSG2,GBSG2-0391,Hormonal therapy,45,<50,Pre,100,II,6,178,77
+GBSG2,GBSG2-0392,No hormonal therapy,58,50-64,Post,35,I,6,130,162
+GBSG2,GBSG2-0393,No hormonal therapy,51,50-64,Post,40,II,8,132,64
+GBSG2,GBSG2-0394,No hormonal therapy,49,<50,Pre,15,II,1,111,19
+GBSG2,GBSG2-0395,No hormonal therapy,43,<50,Pre,30,II,2,32,16
+GBSG2,GBSG2-0396,No hormonal therapy,37,<50,Pre,35,II,7,53,19
+GBSG2,GBSG2-0397,No hormonal therapy,51,50-64,Pre,30,II,2,505,270
+GBSG2,GBSG2-0398,Hormonal therapy,48,<50,Pre,35,II,1,340,32
+GBSG2,GBSG2-0399,No hormonal therapy,54,50-64,Post,21,II,7,6,8
+GBSG2,GBSG2-0400,No hormonal therapy,64,50-64,Post,21,III,1,4,3
+GBSG2,GBSG2-0401,No hormonal therapy,44,<50,Pre,55,III,4,8,8
+GBSG2,GBSG2-0402,No hormonal therapy,67,>=65,Post,30,II,2,5,14
+GBSG2,GBSG2-0403,No hormonal therapy,63,50-64,Post,24,II,3,46,25
+GBSG2,GBSG2-0404,Hormonal therapy,42,<50,Pre,28,III,4,27,22
+GBSG2,GBSG2-0405,Hormonal therapy,60,50-64,Post,12,I,2,402,90
+GBSG2,GBSG2-0406,No hormonal therapy,39,<50,Pre,20,II,1,38,110
+GBSG2,GBSG2-0407,No hormonal therapy,53,50-64,Post,16,II,1,16,120
+GBSG2,GBSG2-0408,Hormonal therapy,38,<50,Pre,61,II,8,624,569
+GBSG2,GBSG2-0409,No hormonal therapy,61,50-64,Post,40,I,15,185,206
+GBSG2,GBSG2-0410,No hormonal therapy,47,<50,Pre,15,II,1,38,0
+GBSG2,GBSG2-0411,No hormonal therapy,52,50-64,Post,25,III,3,10,15
+GBSG2,GBSG2-0412,No hormonal therapy,67,>=65,Post,65,II,8,0,0
+GBSG2,GBSG2-0413,Hormonal therapy,61,50-64,Post,25,II,18,595,419
+GBSG2,GBSG2-0414,Hormonal therapy,57,50-64,Post,15,II,3,44,78
+GBSG2,GBSG2-0415,Hormonal therapy,42,<50,Pre,9,I,8,77,40
+GBSG2,GBSG2-0416,Hormonal therapy,39,<50,Pre,20,III,1,2,2
+GBSG2,GBSG2-0417,No hormonal therapy,34,<50,Pre,50,III,7,4,1
+GBSG2,GBSG2-0418,Hormonal therapy,52,50-64,Pre,50,II,7,45,39
+GBSG2,GBSG2-0419,Hormonal therapy,53,50-64,Pre,45,II,4,395,44
+GBSG2,GBSG2-0420,No hormonal therapy,49,<50,Pre,20,I,3,151,16
+GBSG2,GBSG2-0421,Hormonal therapy,46,<50,Pre,23,III,8,2,1
+GBSG2,GBSG2-0422,No hormonal therapy,36,<50,Pre,36,II,1,76,14
+GBSG2,GBSG2-0423,No hormonal therapy,39,<50,Pre,28,II,3,5,4
+GBSG2,GBSG2-0424,No hormonal therapy,46,<50,Pre,28,III,16,12,8
+GBSG2,GBSG2-0425,No hormonal therapy,47,<50,Pre,70,II,1,51,28
+GBSG2,GBSG2-0426,No hormonal therapy,46,<50,Pre,45,I,9,239,58
+GBSG2,GBSG2-0427,No hormonal therapy,47,<50,Pre,35,II,1,48,68
+GBSG2,GBSG2-0428,No hormonal therapy,57,50-64,Post,18,II,6,74,124
+GBSG2,GBSG2-0429,Hormonal therapy,60,50-64,Post,25,II,7,116,435
+GBSG2,GBSG2-0430,Hormonal therapy,64,50-64,Post,36,II,2,122,198
+GBSG2,GBSG2-0431,Hormonal therapy,54,50-64,Post,40,III,4,3,2
+GBSG2,GBSG2-0432,No hormonal therapy,54,50-64,Post,27,II,5,138,23
+GBSG2,GBSG2-0433,No hormonal therapy,46,<50,Pre,35,II,6,405,27
+GBSG2,GBSG2-0434,No hormonal therapy,49,<50,Pre,17,II,2,324,94
+GBSG2,GBSG2-0435,No hormonal therapy,50,50-64,Pre,18,III,1,1,4
+GBSG2,GBSG2-0436,Hormonal therapy,55,50-64,Post,15,II,3,16,14
+GBSG2,GBSG2-0437,Hormonal therapy,45,<50,Pre,23,II,4,1,4
+GBSG2,GBSG2-0438,No hormonal therapy,51,50-64,Post,30,III,10,15,103
+GBSG2,GBSG2-0439,No hormonal therapy,43,<50,Pre,25,II,11,1,1
+GBSG2,GBSG2-0440,Hormonal therapy,59,50-64,Post,30,II,13,7,81
+GBSG2,GBSG2-0441,No hormonal therapy,59,50-64,Post,27,III,20,9,2
+GBSG2,GBSG2-0442,No hormonal therapy,47,<50,Pre,28,III,7,16,92
+GBSG2,GBSG2-0443,No hormonal therapy,48,<50,Pre,35,III,10,2,222
+GBSG2,GBSG2-0444,No hormonal therapy,47,<50,Pre,16,II,2,128,18
+GBSG2,GBSG2-0445,No hormonal therapy,49,<50,Post,21,II,5,80,152
+GBSG2,GBSG2-0446,Hormonal therapy,65,>=65,Post,25,III,2,17,14
+GBSG2,GBSG2-0447,No hormonal therapy,60,50-64,Post,21,II,1,58,701
+GBSG2,GBSG2-0448,No hormonal therapy,52,50-64,Post,35,III,1,8,5
+GBSG2,GBSG2-0449,No hormonal therapy,48,<50,Post,22,II,4,14,0
+GBSG2,GBSG2-0450,Hormonal therapy,62,50-64,Post,20,II,1,100,100
+GBSG2,GBSG2-0451,No hormonal therapy,46,<50,Post,20,II,2,32,29
+GBSG2,GBSG2-0452,No hormonal therapy,59,50-64,Post,21,II,4,0,75
+GBSG2,GBSG2-0453,Hormonal therapy,69,>=65,Post,21,III,1,51,749
+GBSG2,GBSG2-0454,Hormonal therapy,68,>=65,Post,45,I,3,31,145
+GBSG2,GBSG2-0455,Hormonal therapy,74,>=65,Post,35,II,11,10,472
+GBSG2,GBSG2-0456,No hormonal therapy,45,<50,Pre,50,I,2,132,200
+GBSG2,GBSG2-0457,No hormonal therapy,43,<50,Pre,55,II,1,23,45
+GBSG2,GBSG2-0458,No hormonal therapy,44,<50,Pre,28,III,4,350,127
+GBSG2,GBSG2-0459,Hormonal therapy,44,<50,Pre,24,III,5,187,62
+GBSG2,GBSG2-0460,Hormonal therapy,72,>=65,Post,17,II,1,229,533
+GBSG2,GBSG2-0461,Hormonal therapy,80,>=65,Post,7,II,7,2380,972
+GBSG2,GBSG2-0462,Hormonal therapy,49,<50,Pre,100,II,35,84,24
+GBSG2,GBSG2-0463,No hormonal therapy,57,50-64,Post,12,I,1,84,24
+GBSG2,GBSG2-0464,No hormonal therapy,60,50-64,Post,32,III,8,162,315
+GBSG2,GBSG2-0465,No hormonal therapy,76,>=65,Post,37,III,24,11,0
+GBSG2,GBSG2-0466,Hormonal therapy,57,50-64,Post,35,II,4,18,0
+GBSG2,GBSG2-0467,Hormonal therapy,75,>=65,Post,16,I,1,250,533
+GBSG2,GBSG2-0468,Hormonal therapy,62,50-64,Post,22,II,1,263,34
+GBSG2,GBSG2-0469,Hormonal therapy,46,<50,Pre,60,II,19,2,16
+GBSG2,GBSG2-0470,Hormonal therapy,53,50-64,Post,17,II,1,25,30
+GBSG2,GBSG2-0471,No hormonal therapy,43,<50,Pre,20,II,3,980,45
+GBSG2,GBSG2-0472,No hormonal therapy,51,50-64,Post,32,III,10,0,0
+GBSG2,GBSG2-0473,No hormonal therapy,41,<50,Pre,30,III,11,6,5
+GBSG2,GBSG2-0474,No hormonal therapy,63,50-64,Post,45,III,2,530,328
+GBSG2,GBSG2-0475,Hormonal therapy,41,<50,Pre,20,III,3,13,1
+GBSG2,GBSG2-0476,Hormonal therapy,74,>=65,Post,30,III,12,432,246
+GBSG2,GBSG2-0477,Hormonal therapy,57,50-64,Post,30,II,1,17,83
+GBSG2,GBSG2-0478,Hormonal therapy,44,<50,Pre,20,II,6,150,67
+GBSG2,GBSG2-0479,Hormonal therapy,48,<50,Pre,24,II,1,211,187
+GBSG2,GBSG2-0480,No hormonal therapy,47,<50,Pre,15,III,1,139,36
+GBSG2,GBSG2-0481,Hormonal therapy,70,>=65,Post,25,II,4,34,273
+GBSG2,GBSG2-0482,No hormonal therapy,49,<50,Pre,14,II,1,160,12
+GBSG2,GBSG2-0483,Hormonal therapy,49,<50,Post,24,II,2,120,117
+GBSG2,GBSG2-0484,Hormonal therapy,58,50-64,Post,35,II,11,2,76
+GBSG2,GBSG2-0485,No hormonal therapy,59,50-64,Post,30,II,1,87,8
+GBSG2,GBSG2-0486,No hormonal therapy,60,50-64,Post,35,II,2,5,4
+GBSG2,GBSG2-0487,Hormonal therapy,63,50-64,Post,30,I,5,144,221
+GBSG2,GBSG2-0488,No hormonal therapy,44,<50,Pre,15,II,1,175,88
+GBSG2,GBSG2-0489,Hormonal therapy,79,>=65,Post,23,I,1,60,80
+GBSG2,GBSG2-0490,No hormonal therapy,47,<50,Pre,25,I,1,38,44
+GBSG2,GBSG2-0491,Hormonal therapy,61,50-64,Post,30,II,1,24,38
+GBSG2,GBSG2-0492,Hormonal therapy,64,50-64,Post,35,II,3,47,64
+GBSG2,GBSG2-0493,Hormonal therapy,51,50-64,Pre,21,II,1,3,2
+GBSG2,GBSG2-0494,No hormonal therapy,44,<50,Pre,22,II,2,107,94
+GBSG2,GBSG2-0495,Hormonal therapy,60,50-64,Post,25,I,3,78,363
+GBSG2,GBSG2-0496,Hormonal therapy,55,50-64,Post,50,II,1,14,203
+GBSG2,GBSG2-0497,No hormonal therapy,70,>=65,Post,80,III,8,0,0
+GBSG2,GBSG2-0498,No hormonal therapy,65,>=65,Post,20,I,2,912,606
+GBSG2,GBSG2-0499,No hormonal therapy,53,50-64,Pre,20,II,2,89,36
+GBSG2,GBSG2-0500,Hormonal therapy,54,50-64,Post,25,III,3,1,83
+GBSG2,GBSG2-0501,No hormonal therapy,65,>=65,Post,25,II,2,86,135
+GBSG2,GBSG2-0502,Hormonal therapy,62,50-64,Post,30,II,2,5,104
+GBSG2,GBSG2-0503,Hormonal therapy,48,<50,Pre,30,I,3,133,129
+GBSG2,GBSG2-0504,Hormonal therapy,48,<50,Post,35,I,2,845,105
+GBSG2,GBSG2-0505,No hormonal therapy,42,<50,Pre,40,II,10,130,51
+GBSG2,GBSG2-0506,No hormonal therapy,48,<50,Pre,30,II,16,29,43
+GBSG2,GBSG2-0507,No hormonal therapy,66,>=65,Post,25,I,2,22,121
+GBSG2,GBSG2-0508,Hormonal therapy,63,50-64,Post,25,II,13,26,348
+GBSG2,GBSG2-0509,No hormonal therapy,64,50-64,Post,35,I,4,858,15
+GBSG2,GBSG2-0510,Hormonal therapy,68,>=65,Post,35,II,2,3,99
+GBSG2,GBSG2-0511,No hormonal therapy,44,<50,Pre,40,II,4,364,159
+GBSG2,GBSG2-0512,No hormonal therapy,43,<50,Pre,27,II,2,91,117
+GBSG2,GBSG2-0513,No hormonal therapy,67,>=65,Post,35,II,3,19,38
+GBSG2,GBSG2-0514,Hormonal therapy,37,<50,Pre,20,II,9,0,0
+GBSG2,GBSG2-0515,No hormonal therapy,54,50-64,Post,23,III,10,13,6
+GBSG2,GBSG2-0516,No hormonal therapy,52,50-64,Post,17,II,4,558,522
+GBSG2,GBSG2-0517,No hormonal therapy,43,<50,Pre,80,III,11,9,1
+GBSG2,GBSG2-0518,No hormonal therapy,56,50-64,Post,31,II,1,45,286
+GBSG2,GBSG2-0519,No hormonal therapy,42,<50,Post,21,I,4,147,95
+GBSG2,GBSG2-0520,No hormonal therapy,56,50-64,Post,16,II,10,4,2
+GBSG2,GBSG2-0521,No hormonal therapy,61,50-64,Post,36,II,6,107,158
+GBSG2,GBSG2-0522,No hormonal therapy,67,>=65,Post,17,II,4,390,386
+GBSG2,GBSG2-0523,Hormonal therapy,63,50-64,Post,21,I,2,16,241
+GBSG2,GBSG2-0524,Hormonal therapy,66,>=65,Post,20,II,9,1,11
+GBSG2,GBSG2-0525,No hormonal therapy,37,<50,Pre,25,III,1,13,1
+GBSG2,GBSG2-0526,Hormonal therapy,71,>=65,Post,16,II,1,98,306
+GBSG2,GBSG2-0527,No hormonal therapy,43,<50,Pre,28,I,1,437,33
+GBSG2,GBSG2-0528,No hormonal therapy,64,50-64,Post,22,III,1,8,11
+GBSG2,GBSG2-0529,Hormonal therapy,64,50-64,Post,27,II,3,186,139
+GBSG2,GBSG2-0530,No hormonal therapy,46,<50,Pre,32,II,5,9,13
+GBSG2,GBSG2-0531,No hormonal therapy,45,<50,Pre,50,II,7,20,23
+GBSG2,GBSG2-0532,Hormonal therapy,67,>=65,Post,24,II,4,96,90
+GBSG2,GBSG2-0533,No hormonal therapy,37,<50,Pre,25,III,8,9,0
+GBSG2,GBSG2-0534,No hormonal therapy,65,>=65,Post,22,I,6,386,31
+GBSG2,GBSG2-0535,No hormonal therapy,21,<50,Pre,15,II,3,24,25
+GBSG2,GBSG2-0536,Hormonal therapy,54,50-64,Post,21,II,7,25,88
+GBSG2,GBSG2-0537,No hormonal therapy,46,<50,Pre,45,II,8,2,4
+GBSG2,GBSG2-0538,Hormonal therapy,63,50-64,Post,18,II,1,48,18
+GBSG2,GBSG2-0539,Hormonal therapy,46,<50,Post,31,III,1,6,3
+GBSG2,GBSG2-0540,No hormonal therapy,58,50-64,Post,31,II,2,240,394
+GBSG2,GBSG2-0541,No hormonal therapy,48,<50,Pre,15,II,2,166,128
+GBSG2,GBSG2-0542,No hormonal therapy,41,<50,Pre,23,III,2,26,4
+GBSG2,GBSG2-0543,No hormonal therapy,32,<50,Pre,17,III,1,19,8
+GBSG2,GBSG2-0544,Hormonal therapy,66,>=65,Post,42,III,11,412,339
+GBSG2,GBSG2-0545,No hormonal therapy,64,50-64,Post,14,II,1,199,604
+GBSG2,GBSG2-0546,No hormonal therapy,50,50-64,Pre,13,III,5,8,32
+GBSG2,GBSG2-0547,No hormonal therapy,47,<50,Pre,23,III,2,18,9
+GBSG2,GBSG2-0548,Hormonal therapy,60,50-64,Post,15,I,7,14,8
+GBSG2,GBSG2-0549,No hormonal therapy,49,<50,Pre,23,II,2,98,31
+GBSG2,GBSG2-0550,Hormonal therapy,57,50-64,Post,60,III,18,11,13
+GBSG2,GBSG2-0551,No hormonal therapy,57,50-64,Post,50,III,13,22,47
+GBSG2,GBSG2-0552,Hormonal therapy,67,>=65,Post,15,I,1,208,257
+GBSG2,GBSG2-0553,Hormonal therapy,58,50-64,Post,25,I,1,241,28
+GBSG2,GBSG2-0554,No hormonal therapy,61,50-64,Post,25,II,2,406,174
+GBSG2,GBSG2-0555,No hormonal therapy,65,>=65,Post,22,II,8,4,2
+GBSG2,GBSG2-0556,No hormonal therapy,44,<50,Pre,70,II,19,28,31
+GBSG2,GBSG2-0557,No hormonal therapy,61,50-64,Post,18,III,4,8,10
+GBSG2,GBSG2-0558,No hormonal therapy,62,50-64,Post,22,II,7,76,153
+GBSG2,GBSG2-0559,No hormonal therapy,51,50-64,Pre,50,II,5,360,57
+GBSG2,GBSG2-0560,Hormonal therapy,47,<50,Post,23,III,5,0,0
+GBSG2,GBSG2-0561,No hormonal therapy,44,<50,Pre,15,II,1,0,0
+GBSG2,GBSG2-0562,Hormonal therapy,61,50-64,Post,35,III,16,10,13
+GBSG2,GBSG2-0563,No hormonal therapy,48,<50,Pre,21,III,8,0,0
+GBSG2,GBSG2-0564,Hormonal therapy,51,50-64,Pre,16,II,5,167,15
+GBSG2,GBSG2-0565,No hormonal therapy,66,>=65,Post,22,II,4,11,22
+GBSG2,GBSG2-0566,No hormonal therapy,45,<50,Pre,14,III,1,5,43
+GBSG2,GBSG2-0567,No hormonal therapy,66,>=65,Post,21,II,1,9,898
+GBSG2,GBSG2-0568,Hormonal therapy,69,>=65,Post,40,III,1,3,9
+GBSG2,GBSG2-0569,No hormonal therapy,49,<50,Pre,20,II,7,63,27
+GBSG2,GBSG2-0570,No hormonal therapy,62,50-64,Post,12,II,5,142,91
+GBSG2,GBSG2-0571,Hormonal therapy,33,<50,Pre,19,II,2,0,0
+GBSG2,GBSG2-0572,No hormonal therapy,46,<50,Pre,30,II,2,26,223
+GBSG2,GBSG2-0573,No hormonal therapy,47,<50,Pre,20,II,1,48,26
+GBSG2,GBSG2-0574,Hormonal therapy,35,<50,Pre,35,II,4,0,0
+GBSG2,GBSG2-0575,No hormonal therapy,34,<50,Pre,40,III,1,0,37
+GBSG2,GBSG2-0576,No hormonal therapy,38,<50,Pre,24,I,1,138,82
+GBSG2,GBSG2-0577,No hormonal therapy,54,50-64,Post,27,III,1,27,792
+GBSG2,GBSG2-0578,No hormonal therapy,31,<50,Pre,55,II,3,28,89
+GBSG2,GBSG2-0579,No hormonal therapy,41,<50,Pre,25,II,5,6,9
+GBSG2,GBSG2-0580,No hormonal therapy,43,<50,Pre,55,II,1,4,124
+GBSG2,GBSG2-0581,Hormonal therapy,52,50-64,Post,35,II,21,11,57
+GBSG2,GBSG2-0582,Hormonal therapy,65,>=65,Post,25,III,18,0,0
+GBSG2,GBSG2-0583,No hormonal therapy,47,<50,Post,45,II,2,345,42
+GBSG2,GBSG2-0584,No hormonal therapy,65,>=65,Post,10,I,2,213,209
+GBSG2,GBSG2-0585,Hormonal therapy,53,50-64,Post,37,II,5,345,47
+GBSG2,GBSG2-0586,No hormonal therapy,45,<50,Pre,15,II,3,28,27
+GBSG2,GBSG2-0587,No hormonal therapy,53,50-64,Pre,19,III,1,74,534
+GBSG2,GBSG2-0588,Hormonal therapy,50,50-64,Post,25,II,3,0,496
+GBSG2,GBSG2-0589,No hormonal therapy,54,50-64,Post,50,III,6,7,0
+GBSG2,GBSG2-0590,Hormonal therapy,64,50-64,Post,40,II,23,16,22
+GBSG2,GBSG2-0591,No hormonal therapy,29,<50,Pre,15,III,12,18,40
+GBSG2,GBSG2-0592,No hormonal therapy,48,<50,Pre,60,I,4,312,20
+GBSG2,GBSG2-0593,No hormonal therapy,40,<50,Pre,30,III,3,2,16
+GBSG2,GBSG2-0594,No hormonal therapy,65,>=65,Post,35,II,1,7,74
+GBSG2,GBSG2-0595,No hormonal therapy,50,50-64,Post,40,II,1,80,21
+GBSG2,GBSG2-0596,No hormonal therapy,55,50-64,Post,34,II,6,109,477
+GBSG2,GBSG2-0597,Hormonal therapy,51,50-64,Post,42,II,7,58,75
+GBSG2,GBSG2-0598,Hormonal therapy,59,50-64,Post,12,III,1,1,3
+GBSG2,GBSG2-0599,Hormonal therapy,51,50-64,Post,4,I,4,638,232
+GBSG2,GBSG2-0600,No hormonal therapy,35,<50,Pre,22,II,13,16,25
+GBSG2,GBSG2-0601,No hormonal therapy,48,<50,Pre,52,II,11,0,0
+GBSG2,GBSG2-0602,No hormonal therapy,48,<50,Post,40,II,1,10,72
+GBSG2,GBSG2-0603,Hormonal therapy,62,50-64,Post,39,II,4,73,235
+GBSG2,GBSG2-0604,No hormonal therapy,47,<50,Pre,40,II,1,44,11
+GBSG2,GBSG2-0605,No hormonal therapy,51,50-64,Post,19,II,2,92,245
+GBSG2,GBSG2-0606,No hormonal therapy,42,<50,Pre,40,II,10,256,0
+GBSG2,GBSG2-0607,No hormonal therapy,63,50-64,Post,27,II,1,0,0
+GBSG2,GBSG2-0608,Hormonal therapy,62,50-64,Post,20,II,7,0,0
+GBSG2,GBSG2-0609,No hormonal therapy,57,50-64,Post,15,II,1,91,125
+GBSG2,GBSG2-0610,No hormonal therapy,25,<50,Pre,29,II,3,0,0
+GBSG2,GBSG2-0611,Hormonal therapy,35,<50,Pre,30,III,4,49,288
+GBSG2,GBSG2-0612,No hormonal therapy,51,50-64,Pre,30,II,1,119,44
+GBSG2,GBSG2-0613,No hormonal therapy,51,50-64,Post,25,II,2,0,80
+GBSG2,GBSG2-0614,Hormonal therapy,47,<50,Pre,30,II,10,0,0
+GBSG2,GBSG2-0615,Hormonal therapy,34,<50,Pre,30,II,2,210,49
+GBSG2,GBSG2-0616,No hormonal therapy,68,>=65,Post,30,II,1,20,312
+GBSG2,GBSG2-0617,Hormonal therapy,64,50-64,Post,30,III,12,550,263
+GBSG2,GBSG2-0618,No hormonal therapy,42,<50,Pre,55,III,7,20,20
+GBSG2,GBSG2-0619,No hormonal therapy,37,<50,Pre,35,III,1,242,67
+GBSG2,GBSG2-0620,Hormonal therapy,65,>=65,Post,45,II,17,27,32
+GBSG2,GBSG2-0621,No hormonal therapy,62,50-64,Post,27,II,13,197,79
+GBSG2,GBSG2-0622,No hormonal therapy,36,<50,Pre,24,III,2,0,0
+GBSG2,GBSG2-0623,No hormonal therapy,49,<50,Pre,22,III,3,0,0
+GBSG2,GBSG2-0624,No hormonal therapy,45,<50,Post,30,I,2,197,49
+GBSG2,GBSG2-0625,No hormonal therapy,38,<50,Pre,22,II,10,48,78
+GBSG2,GBSG2-0626,No hormonal therapy,55,50-64,Post,40,II,13,0,0
+GBSG2,GBSG2-0627,Hormonal therapy,57,50-64,Post,17,II,3,502,145
+GBSG2,GBSG2-0628,No hormonal therapy,47,<50,Pre,40,II,1,0,90
+GBSG2,GBSG2-0629,Hormonal therapy,51,50-64,Post,22,II,4,250,81
+GBSG2,GBSG2-0630,Hormonal therapy,45,<50,Pre,13,III,4,21,27
+GBSG2,GBSG2-0631,No hormonal therapy,41,<50,Pre,10,I,2,241,214
+GBSG2,GBSG2-0632,No hormonal therapy,39,<50,Pre,32,II,9,1,8
+GBSG2,GBSG2-0633,No hormonal therapy,53,50-64,Post,26,III,8,1,1
+GBSG2,GBSG2-0634,No hormonal therapy,59,50-64,Post,35,II,4,1,1
+GBSG2,GBSG2-0635,Hormonal therapy,53,50-64,Post,10,II,2,217,20
+GBSG2,GBSG2-0636,Hormonal therapy,60,50-64,Post,100,II,10,102,88
+GBSG2,GBSG2-0637,No hormonal therapy,50,50-64,Pre,29,I,2,323,60
+GBSG2,GBSG2-0638,No hormonal therapy,51,50-64,Pre,18,I,1,94,60
+GBSG2,GBSG2-0639,No hormonal therapy,51,50-64,Pre,25,II,2,20,11
+GBSG2,GBSG2-0640,No hormonal therapy,43,<50,Pre,18,II,1,10,41
+GBSG2,GBSG2-0641,Hormonal therapy,55,50-64,Post,20,I,4,10,128
+GBSG2,GBSG2-0642,Hormonal therapy,52,50-64,Post,20,II,3,0,15
+GBSG2,GBSG2-0643,Hormonal therapy,57,50-64,Post,32,II,2,43,287
+GBSG2,GBSG2-0644,Hormonal therapy,46,<50,Pre,18,II,1,120,628
+GBSG2,GBSG2-0645,No hormonal therapy,45,<50,Pre,25,III,1,0,4
+GBSG2,GBSG2-0646,No hormonal therapy,43,<50,Pre,32,II,1,171,43
+GBSG2,GBSG2-0647,Hormonal therapy,64,50-64,Post,26,II,2,1356,1144
+GBSG2,GBSG2-0648,No hormonal therapy,62,50-64,Post,35,II,1,2,70
+GBSG2,GBSG2-0649,Hormonal therapy,37,<50,Pre,22,I,3,23,64
+GBSG2,GBSG2-0650,No hormonal therapy,64,50-64,Post,21,II,3,403,253
+GBSG2,GBSG2-0651,No hormonal therapy,45,<50,Pre,60,II,3,74,212
+GBSG2,GBSG2-0652,No hormonal therapy,48,<50,Pre,18,I,1,137,73
+GBSG2,GBSG2-0653,Hormonal therapy,50,50-64,Post,50,II,6,1,2
+GBSG2,GBSG2-0654,Hormonal therapy,32,<50,Pre,20,II,6,8,3
+GBSG2,GBSG2-0655,No hormonal therapy,49,<50,Pre,19,II,2,388,137
+GBSG2,GBSG2-0656,Hormonal therapy,33,<50,Pre,28,III,1,1,1
+GBSG2,GBSG2-0657,Hormonal therapy,58,50-64,Post,35,II,1,6,11
+GBSG2,GBSG2-0658,No hormonal therapy,57,50-64,Post,25,II,1,26,299
+GBSG2,GBSG2-0659,No hormonal therapy,45,<50,Pre,35,II,2,26,36
+GBSG2,GBSG2-0660,No hormonal therapy,66,>=65,Post,30,I,5,100,288
+GBSG2,GBSG2-0661,No hormonal therapy,52,50-64,Pre,37,II,3,66,104
+GBSG2,GBSG2-0662,Hormonal therapy,49,<50,Pre,25,II,3,152,25
+GBSG2,GBSG2-0663,No hormonal therapy,49,<50,Post,22,II,1,14,41
+GBSG2,GBSG2-0664,No hormonal therapy,48,<50,Post,45,I,1,312,236
+GBSG2,GBSG2-0665,Hormonal therapy,62,50-64,Post,60,II,1,56,17
+GBSG2,GBSG2-0666,No hormonal therapy,60,50-64,Post,35,II,3,115,300
+GBSG2,GBSG2-0667,No hormonal therapy,45,<50,Pre,10,II,1,82,8
+GBSG2,GBSG2-0668,No hormonal therapy,60,50-64,Post,37,I,1,296,35
+GBSG2,GBSG2-0669,No hormonal therapy,42,<50,Pre,60,II,15,7,5
+GBSG2,GBSG2-0670,Hormonal therapy,57,50-64,Post,36,III,1,170,192
+GBSG2,GBSG2-0671,Hormonal therapy,53,50-64,Post,27,III,12,44,42
+GBSG2,GBSG2-0672,No hormonal therapy,56,50-64,Post,55,III,3,46,31
+GBSG2,GBSG2-0673,No hormonal therapy,46,<50,Pre,23,II,2,120,41
+GBSG2,GBSG2-0674,No hormonal therapy,49,<50,Post,30,II,2,254,353
+GBSG2,GBSG2-0675,Hormonal therapy,56,50-64,Post,32,II,2,53,174
+GBSG2,GBSG2-0676,No hormonal therapy,59,50-64,Post,24,II,1,860,413
+GBSG2,GBSG2-0677,Hormonal therapy,56,50-64,Post,42,I,5,113,700
+GBSG2,GBSG2-0678,No hormonal therapy,46,<50,Pre,32,II,1,108,52
+GBSG2,GBSG2-0679,Hormonal therapy,61,50-64,Post,27,II,5,141,346
+GBSG2,GBSG2-0680,No hormonal therapy,40,<50,Pre,40,II,6,227,10
+GBSG2,GBSG2-0681,Hormonal therapy,60,50-64,Post,40,II,6,8,11
+GBSG2,GBSG2-0682,No hormonal therapy,49,<50,Pre,30,III,3,1,84
+GBSG2,GBSG2-0683,Hormonal therapy,53,50-64,Post,25,III,17,0,0
+GBSG2,GBSG2-0684,No hormonal therapy,51,50-64,Pre,25,III,5,43,0
+GBSG2,GBSG2-0685,No hormonal therapy,52,50-64,Post,23,II,3,15,34
+GBSG2,GBSG2-0686,No hormonal therapy,55,50-64,Post,23,II,9,116,15
